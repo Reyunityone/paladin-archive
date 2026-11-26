@@ -1,5 +1,5 @@
-Lui puzza
-{.blazon}
+Lui puzza.
+{ .blazon }
 
 # Primo inquisitore
 

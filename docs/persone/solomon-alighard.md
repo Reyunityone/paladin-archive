@@ -1,7 +1,7 @@
 password: solomon
 
 E' proprio il primo inquisitore
-{.blazon}
+{ .blazon }
 
 # Solomon Alighard
 
