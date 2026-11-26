@@ -1,7 +1,7 @@
-# Primo Inquisitore
-
 Lui puzza
 {.blazon}
+
+# Primo inquisitore
 
 Informazioni a caso.
 

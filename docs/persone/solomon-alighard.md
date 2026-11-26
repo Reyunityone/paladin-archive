@@ -1,9 +1,9 @@
 password: solomon
 
-# Solomon Alighard
-
 E' proprio il primo inquisitore
 {.blazon}
+
+# Solomon Alighard
 
 Parenti
 : Boreas, purtroppo
