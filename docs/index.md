@@ -1,7 +1,7 @@
 La conoscenza, a vostra disposizione.
 { .blazon }
 
-# The Paladin's Archive
+# L'Archivio dei Paladini
 
 Qui sono conservati i manoscritti che alcuni paladini della Spedizione hanno creato per condividere le informazioni con tutti.
 
