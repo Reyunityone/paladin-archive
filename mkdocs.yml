@@ -1,0 +1,50 @@
+site_name: L'Archivio dei Paladini
+site_description: Le informazioni su tutta Rhymil custodite dai rappresentanti dell'Ordine nella spedizione.
+copyright: Archivio redatto da Nocto Rellman, Hermes Calighe e Boreas Bonaventura.
+
+theme:
+    name: material
+    custom_dir: overrides
+    language: custom
+    logo: assets/logo.png
+    favicon: assets/logo.png
+    font:
+        text: Newsreader
+    palette:
+        scheme: default
+        primary: custom
+        accent: custom
+    features:
+        - navigation.indexes
+        - navigation.sections
+        - navigation.top
+        - search.highlight
+        - search.suggest
+
+extra_css:
+    - stylesheets/extra.css
+
+markdown_extensions:
+    - attr_list # lets you write { .blazon } under a line
+    - def_list
+    - md_in_html
+    - toc:
+          permalink: false
+          title: Sezioni del manoscritto
+
+plugins:
+    - search
+    # Per le pagine protette da password.
+    - encryptcontent:
+          title_prefix: "Sigillato: "
+          summary: "Questo elemento è sigillato. Utilizza la parola d'ordine."
+          placeholder: "Parola d'ordine"
+          decryption_failure_message: "La parola d'ordine non è corretta."
+          encryption_info_message: "Ottieni la parola d'ordine in gioco."
+
+# QUI VANNO AGGIUNTE TUTTE LE PAGINE CHE DEVONO APPARIRE IN NAVIGAZIONE
+nav:
+    - Home: index.md
+    - Persone:
+          - persone/index.md
+          - Primo Inqusitore: persone/primo-inquisitore.md

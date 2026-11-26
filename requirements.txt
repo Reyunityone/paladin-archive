@@ -1,0 +1,3 @@
+mkdocs-material
+# Uncomment when you want password-locked pages:
+# mkdocs-encryptcontent-plugin

@@ -1,0 +1,127 @@
+@import url("https://fonts.googleapis.com/css2?family=Marcellus&display=swap");
+
+/* ---------- palette: white, pale sky, steel-blue ink ---------- */
+:root > * {
+  --pa-white: #fcfdff;
+  --pa-sky: #bcd8ee;
+  --pa-sky-deep: #8fb8dc;
+  --pa-ink: #1f3a56;
+  --pa-link: #2f6aa3;
+  --pa-quiet: #5c7691;
+  --pa-silver: #c9d6e2;
+
+  --md-primary-fg-color: #bcd8ee;
+  --md-primary-fg-color--light: #d6e7f4;
+  --md-primary-fg-color--dark: #8fb8dc;
+  --md-primary-bg-color: #1f3a56;
+  --md-primary-bg-color--light: #1f3a56cc;
+  --md-accent-fg-color: #2f6aa3;
+  --md-default-bg-color: #fcfdff;
+  --md-default-fg-color: #1f3a56;
+  --md-default-fg-color--light: #5c7691;
+  --md-default-fg-color--lighter: #c9d6e2;
+  --md-default-fg-color--lightest: #e3ebf2;
+  --md-typeset-color: #1f3a56;
+  --md-typeset-a-color: #2f6aa3;
+  --md-footer-bg-color: #bcd8ee;
+  --md-footer-fg-color: #1f3a56;
+  --md-footer-fg-color--light: #1f3a56cc;
+  --md-footer-fg-color--lighter: #1f3a5699;
+}
+
+/* ---------- text ---------- */
+.md-typeset { font-size: 1rem; line-height: 1.65; }
+.md-typeset p { max-width: 62ch; }
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  font-family: "Marcellus", serif;
+  font-weight: 400;
+  color: var(--pa-ink);
+  letter-spacing: 0.005em;
+}
+.md-typeset h1 {
+  font-size: 2.6rem;
+  line-height: 1.1;
+  margin: 0 0 1.4rem;
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid var(--pa-silver);
+}
+.md-typeset h2 { font-size: 1.6rem; margin: 2.2rem 0 0.5rem; }
+.md-typeset h3 { font-size: 1.3rem; }
+
+/* blazon line like this BLA BLA { .blazon } */
+.md-typeset .blazon {
+  font-style: italic;
+  color: var(--pa-quiet);
+  margin: 0 0 0.2rem;
+}
+
+/* facts table, written as a definition list in markdown */
+.md-typeset dl {
+  display: grid;
+  grid-template-columns: 8.5em 1fr;
+  max-width: 62ch;
+  margin: 1.6rem 0;
+  border-bottom: 1px solid var(--pa-silver);
+}
+.md-typeset dl dt,
+.md-typeset dl dd {
+  margin: 0;
+  padding: 0.4rem 0;
+  border-top: 1px solid var(--pa-silver);
+  font-weight: 400;
+}
+.md-typeset dl dt { font-style: italic; color: var(--pa-quiet); }
+
+.md-typeset hr { border-color: var(--pa-silver); }
+.md-typeset blockquote { border-left: 2px solid var(--pa-sky-deep); color: var(--pa-quiet); }
+
+/* ---------- header ---------- */
+.md-header {
+  background: var(--pa-sky);
+  color: var(--pa-ink);
+  box-shadow: none;
+  border-bottom: 1px solid #ffffff;
+}
+.md-header__title { font-family: "Marcellus", serif; font-size: 0.95rem; }
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg { height: 2.2rem; width: auto; }
+
+.md-search__input { background: #ffffff99; color: var(--pa-ink); }
+.md-search__input::placeholder { color: var(--pa-quiet); font-style: italic; }
+.md-search__form .md-icon,
+.md-search__icon { color: var(--pa-ink); }
+
+/* ---------- the banner (left menu) ---------- */
+.md-nav__title { font-family: "Marcellus", serif; }
+
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary .md-sidebar__inner {
+    background: var(--pa-sky);
+    border-top: 7px solid #8fa6bb;                 /* the rod it hangs from */
+    outline: 1px dashed #ffffffcc;                 /* the stitching */
+    outline-offset: -9px;
+    padding: 1.6rem 0.9rem 2rem;
+    margin-top: 0.4rem;
+  }
+  .md-sidebar--primary .md-nav--primary > .md-nav__title { display: none; }
+  .md-sidebar--primary .md-nav__link { color: var(--pa-ink); padding: 0.2rem 0.5rem; }
+  .md-sidebar--primary .md-nav__item--section > .md-nav__link {
+    font-family: "Marcellus", serif;
+    font-size: 0.8rem;
+    border-top: 1px solid #ffffffb0;
+    margin-top: 0.7rem;
+    padding-top: 0.5rem;
+  }
+  .md-sidebar--primary .md-nav__link:hover { background: #ffffff80; color: var(--pa-ink); }
+  .md-sidebar--primary .md-nav__link--active { background: var(--pa-white); color: var(--pa-ink); }
+}
+
+/* ---------- footer ---------- */
+.md-footer-meta { background: var(--pa-sky); }
+.md-footer-meta__inner,
+.md-copyright,
+.md-copyright a { color: var(--pa-ink); font-style: italic; }

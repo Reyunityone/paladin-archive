@@ -1,0 +1,6 @@
+{% import "partials/languages/en.html" as en %}
+{% macro t(key) %}{{ {
+  "search.placeholder": "Consulta l'archivio",
+  "search.result.none": "Elemento non presente nell'archivio",
+  "search.result.placeholder": "Un nome, un luogo..",
+}[key] or en.t(key) }}{% endmacro %}
