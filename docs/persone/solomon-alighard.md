@@ -1,14 +1,18 @@
 password: solomon
 
-E' proprio il primo inquisitore
-{ .blazon }
+Primo Inquisitore
+{ .blazon}
 
 # Solomon Alighard
 
-Parenti
-: Boreas, purtroppo
-
 *(tutta questa sezione è tenuta segreta da Boreas, per il momento)*
+
+Legami conosciuti
+: - Ezekyel Alighard *(gemello)*
+- Augustus Alighard *(fratello)*
+- Malakia Alighard (presumibimente) *(antenato capostipite)*
+- Boreas Alighard Bonaventura *(lontana parente)*
+- Revrie Alighard *(lontana parente)*
 
 ### Biografia
 Solomon Alighard (attuale Patriarca e ex-Primo Inquisitore) è il gemello di Ezekyel Alighard e il fratello di Augustus Alighard. Tutti e tre fanno parte del ramo principale ancora in vita della Famiglia Alighard. 
