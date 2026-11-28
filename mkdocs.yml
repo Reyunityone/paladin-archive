@@ -50,3 +50,7 @@ nav:
           - Primo Inqusitore: persone/primo-inquisitore.md
           - Isabela De Berry: persone/isabela-deberry.md
           - John Morriver: persone/john-morriver.md
+    - Organizzazioni:
+         - organizzazioni/index.md
+         - L'Ombra: organizzazioni/ombra.md
+         - I demoni: organizzazioni/demoni.md
