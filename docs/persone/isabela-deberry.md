@@ -9,7 +9,7 @@ Sono passate sotto i riflettori le presunte, o confermate, relazioni sentimental
 Morte
 : 07-Esiliéon-500 d.C. (Cittadella di Folbon)
 
-## Storia pregressa
+## Biografia
 
 Isabela De Berry inizierà la sua carriera nella pirateria quando sposerà uno dei capitani minori di Jhon Morriver. Il matrimonio sarà burrascoso e, durante la rivolta di Taritas, aiutata dalle altre donne della ciurma, Isabela coglierà l'occasione per organizzare un'insurrezione contro suo marito, uccidendolo e prendeno il controllo della sua nave, Il Canto della Sirena.
 Terminata la rivolta di Tritas, Isabela avrà un breve ma intenso confronto con la regina Kess, la quale pensava che Isabela stessa dalla parte di Jhon Morriver. Risolte le incompresnioni, le due diventeranno OTTIME amiche.
