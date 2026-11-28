@@ -21,10 +21,10 @@ Malakia Alighard (presumibimente)
 : *Antenato capostipite*
 
 Boreas Alighard Bonaventura 
-: *lontana parente*
+: *Lontana parente*
 
 Revrie Alighard 
-: *lontana parente*
+: *Lontana parente*
 
 ---
 
