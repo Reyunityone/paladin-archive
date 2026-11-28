@@ -7,7 +7,8 @@ Primo Inquisitore
 
 *(tutta questa sezione è tenuta segreta da Boreas, per il momento)*
 
-
+Uno degli ultimi Alighard della casata principale ancora in vita, portatore della Fiamma di Ewylion, Patriarca della Chiesa di Ewylion, ex-Primo Inquisitore. Un uomo che si odia e la cui unica fine giusta è una morte che faccia ammenda per il suo passato. 
+Anche i mostri meritano una morte dignitosa.
 
 ## **Legami conosciuti**
 
