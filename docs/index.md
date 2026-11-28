@@ -6,3 +6,5 @@ La conoscenza, a vostra disposizione.
 Qui sono conservati i manoscritti che alcuni paladini della Spedizione hanno creato per condividere le informazioni con tutti.
 
 - [Persone](persone/index.md): persone importanti di cui siamo a conoscenza.
+
+- [Organizzazioni](organizzazioni/index.md): organizzazioni che influenzano Rhymil di cui siamo a conoscenza.
