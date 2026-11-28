@@ -7,21 +7,24 @@ Primo Inquisitore
 
 *(tutta questa sezione è tenuta segreta da Boreas, per il momento)*
 
-Legami conosciuti: Legame
 
-Legami conosciuti
-: Ezekyel Alighard 
+
+## **Legami conosciuti**
+
+Ezekyel Alighard 
+: *Gemello* 
+
 Augustus Alighard 
-Malakia Alighard (presumibimente)
-Boreas Alighard Bonaventura 
-Revrie Alighard 
+: *Fratello*
 
-Legame
-: *(gemello)* 
-*(fratello)*
-*(antenato capostipite)*
-*(lontana parente)*
-*(lontana parente)*
+Malakia Alighard (presumibimente)
+: *Antenato capostipite*
+
+Boreas Alighard Bonaventura 
+: *lontana parente*
+
+Revrie Alighard 
+: *lontana parente*
 
 ---
 
