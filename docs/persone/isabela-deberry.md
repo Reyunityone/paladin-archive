@@ -19,7 +19,7 @@ Isabela si imbarcherà a sua insaputa sullo Smeraldo Nero, quando questo era anc
 ---
 ## Lo Smeraldo Nero
 
-Ex nave di Arklas. Viene ereditata da Isabela dopo che il demone viene sconfitto per la prima volta.
+Ex nave di Arklas. Viene ereditata da Isabela dopo che il [demone](../organizzazioni/demoni.md) viene sconfitto per la prima volta.
 Isabela utilizzerà per anni lo Smeraldo Nero come sua nave ammiraglia, finché in essa non incomincerà a manifestarsi nuovamente la magia di Arklas. Isabela cercherà di distruggere lo Smeraldo Nero quando il ritorno di Arklas si farà imminente, ma senza successo.
 
 ---
