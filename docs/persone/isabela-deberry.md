@@ -12,7 +12,7 @@ Morte
 ## Biografia
 
 Isabela De Berry inizierà la sua carriera nella pirateria quando sposerà uno dei capitani minori di [John Morriver](john-morriver.md). Il matrimonio sarà burrascoso e, durante la rivolta di Taritas, aiutata dalle altre donne della ciurma, Isabela coglierà l'occasione per organizzare un'insurrezione contro suo marito, uccidendolo e prendendo il controllo della sua nave, Il Canto della Sirena.
-Terminata la rivolta di Tritas, Isabela avrà un breve ma intenso confronto con la regina Kess, la quale pensava che Isabela stessa dalla parte di John Morriver. Risolte le incomprensioni, le due diventeranno OTTIME amiche.
+Terminata la rivolta di Tritas, Isabela avrà un breve ma intenso confronto con la regina Kess, la quale pensava che la Sirena parteggiasse per John Morriver. Risolte le incomprensioni, le due diventeranno OTTIME amiche.
 
 Isabela si imbarcherà a sua insaputa sullo Smeraldo Nero, quando questo era ancora capitanato dal demone Arklas. Dopo un viaggio ai limiti della realtà, dove la capitana otterrà diverse informazioni in merito al demone che risiedeva nella cabina del Primo Ufficiale, ella riuscirà a scappare alle grinfie della bestia. Ma solamente grazie al sacrificio della sua prima ufficiale e cara amica, che si sacrificherà sposando Arklas.
 
