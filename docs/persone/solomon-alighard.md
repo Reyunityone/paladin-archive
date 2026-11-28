@@ -27,6 +27,9 @@ Revrie Alighard
 : *Lontana parente*
 
 ---
+### Aspetto
+A seguito del discorso conseguito a Hope, Solomon si è tolto davanti a noi la maschera Inquisitoriale e ci ha apertamente mostrato il suo volto. In tutto e per tutto, rassomiglia il gemello, Ezekyel Alighard. Non dev'essere difficile confonderli. 
+> *sembra una nota fatta di fretta, come sovrappensiero* Credo che siamo alcuni dei pochi ad aver visto il Primo Inquisitore in volto ed essere sopravvissuti per raccontarlo. E' strano ora collegare un viso al suo nome.
 
 ### Biografia
 Solomon Alighard (attuale Patriarca e ex-Primo Inquisitore) è il gemello di Ezekyel Alighard e il fratello di Augustus Alighard. Tutti e tre fanno parte del ramo principale ancora in vita della Famiglia Alighard. 
@@ -51,7 +54,7 @@ A quel punto Solomon avrà già tagliato le teste di molti alti ufficiali della 
 
 Qualora il piano dovesse fallire e la barriera dovesse cadere prima che noi fossimo in grado di distruggere quante più forze non morte possibile, Solomon agirà per prevenire il disastro, bruciando chiunque e qualunque cosa si trovi all'interno di Città Clericale. 
 
-Su insistenza di Madre Delphine, Solomon ci ha concesso un suo ultimo desiderio: salutare Padre Ezekyel.
+> Su insistenza di Madre Delphine, Solomon ci ha concesso un suo ultimo desiderio: salutare Padre Ezekyel.
 
 ---
 
