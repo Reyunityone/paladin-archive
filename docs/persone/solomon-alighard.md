@@ -8,7 +8,8 @@ Primo Inquisitore
 *(tutta questa sezione è tenuta segreta da Boreas, per il momento)*
 
 Legami conosciuti
-: - Ezekyel Alighard *(gemello)*
+: 
+- Ezekyel Alighard *(gemello)*
 - Augustus Alighard *(fratello)*
 - Malakia Alighard (presumibimente) *(antenato capostipite)*
 - Boreas Alighard Bonaventura *(lontana parente)*
