@@ -6,24 +6,30 @@ La Sirena
 Capitano maggiore della Nuova Fratellanza dei pirati e donna fidata di Re Taritas. Isabela è stata una figura di spicco all'interno della Spedizione, fino alla sua morte per mano del demone maggiore Arklas.
 Sono passate sotto i riflettori le presunte, o confermate, relazioni sentimentali del Capitano Isabela, tra le quali spicca quella con il Primo Paladino.
 
-Morta
+Morte
 : 07-Esiliéon-500 d.C. (Cittadella di Folbon)
 
 ## Storia pregressa
 
+Isabela Deberry inizierà la sua carriera nella pirateria quando sposerà uno dei capitani minori di Jhon Morriver. Il matrimonio sarà burrascoso e, durante la rivolta di Taritas, aiutata dalle altre donne della ciurma, Isabela coglierà l'occasione per organizzare un'insurrezione contro suo marito, uccidendolo e prendeno il controllo della sua nave, Il Canto della Sirena.
+Terminata la rivolta di Tritas, Isabela avrà un breve ma intenso confronto con la regina Kess, la quale pensava che Isabela stessa dalla parte di Jhon Morriver. Risolte le incompresnioni, le due diventeranno OTTIME amiche.
 
+Isabela si imbarcherà a sua insaputa sullo Smeraldo Nero, quando questo era ancora capitanato dal demone Arklas. Dopo un viaggio ai limiti della realtà, dove la capitana otterrà diverse informazioni in merito al demone che risiedeva nella cabina del Primo Ufficiale, ella riuscirà a scappare alle grinfie della bestia. Ma solamente grazie al sacrificio della sua prima ufficiale e cara amica, che si sacrificherà sposando Arklas.
 
+---
 ## Lo Smeraldo Nero
 
 Ex nave di Arklas. Viene ereditata da Isabela dopo che il demone viene sconfitto per la prima volta.
 Isabela utilizzerà per anni lo Smeraldo Nero come sua nave ammiraglia, finché in essa non incomincerà a manifestarsi nuovamente la magia di Arklas. Isabela cercherà di distruggere lo Smeraldo Nero quando il ritorno di Arklas si farà imminente, ma senza successo.
 
+---
 ## La Collana del Re degli elfi
 
 Collana che era in possesso del Capitano Maggiore Isabela prima che questa venisse uccisa da Arklas.
 La collana era stata data ad Isabela dal suo ex marito, che faceva parte della ciurma di John Morriver. In realtà, era tutto un piano di John Morriver stesso, che voleva sfruttare Isabela per nascondere la collana in piena vista.
 Isabela donerà una delle quattro perle blu che si trovavano sulla collana alla figlia Anamaria. Dopo la morte di quest'ultima, la perla verrà trafugata e utilizzata per intaccare Ewyn e Fedon.
 
+---
 ## La morte
 
 Il 07-Esiliéon-500 d.C., dopo che il demone minore Sir Argumos riuscirà a recuperare l'ultimo dei frammenti corallini nei quali era rinchiusa la coscienza di Arklas, quest'ultimo verrà evocato sul piano materiale.
