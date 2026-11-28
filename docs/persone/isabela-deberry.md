@@ -3,7 +3,7 @@ La Sirena
 
 # Isabela De Berry
 
-Capitano maggiore della Nuova Fratellanza dei pirati e donna fidata di Re Taritas. Isabela è stata una figura di spicco all'interno della Spedizione, fino alla sua morte per mano del demone maggiore Arklas.
+Capitano maggiore della Nuova Fratellanza dei pirati e donna fidata di Re Taritas. Isabela è stata una figura di spicco all'interno della Spedizione, fino alla sua morte per mano del demone maggiore [Arklas](demoni.md).
 Sono passate più volte sotto i riflettori le presunte, o confermate, relazioni sentimentali del Capitano Isabela, tra le quali spicca quella con il Primo Paladino.
 
 Morte
@@ -14,7 +14,7 @@ Morte
 Isabela De Berry inizierà la sua carriera nella pirateria quando sposerà uno dei capitani minori di [John Morriver](john-morriver.md). Il matrimonio sarà burrascoso e, durante la rivolta di Taritas, aiutata dalle altre donne della ciurma, Isabela coglierà l'occasione per organizzare un'insurrezione contro suo marito, uccidendolo e prendendo il controllo della sua nave, Il Canto della Sirena.
 Terminata la rivolta di Tritas, Isabela avrà un breve ma intenso confronto con la regina Kess, la quale pensava che la Sirena parteggiasse per John Morriver. Risolte le incomprensioni, le due diventeranno OTTIME amiche.
 
-Isabela si imbarcherà a sua insaputa sullo Smeraldo Nero, quando questo era ancora capitanato dal demone Arklas. Dopo un viaggio ai limiti della realtà, dove la capitana otterrà diverse informazioni in merito al demone che risiedeva nella cabina del Primo Ufficiale, ella riuscirà a scappare alle grinfie della bestia. Ma solamente grazie al sacrificio della sua prima ufficiale e cara amica, che si sacrificherà sposando Arklas.
+Isabela si imbarcherà a sua insaputa sullo Smeraldo Nero, quando questo era ancora capitanato dal demone Arklas. Dopo un viaggio ai limiti della realtà, dove la capitana otterrà diverse informazioni in merito al demone, ella riuscirà a scappare alle grinfie della bestia. Ma solamente grazie al sacrificio della sua prima ufficiale e cara amica, che si sacrificherà sposando Arklas.
 
 ---
 ## Lo Smeraldo Nero
@@ -32,5 +32,5 @@ Isabela donerà una delle quattro perle blu che si trovavano sulla collana alla 
 ---
 ## La morte
 
-Il 07-Esiliéon-500 d.C., dopo che il demone minore Sir Argumos riuscirà a recuperare l'ultimo dei frammenti corallini nei quali era rinchiusa la coscienza di Arklas, quest'ultimo verrà evocato sul piano materiale.
+Il 07-Esiliéon-500 d.C., dopo che il demone minore [Sir Argumos](demoni.md) riuscirà a recuperare l'ultimo dei frammenti corallini nei quali era rinchiusa la coscienza di Arklas, quest'ultimo verrà evocato sul piano materiale.
 Dopo aver offerto a Isabela di diventare la sua prima ufficiale, al rifiuto di questa, Arklas le spezzerà l'osso del collo, uccidendola.
