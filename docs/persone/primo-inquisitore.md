@@ -14,7 +14,7 @@ Identità
 Età
 : Sconosciuta
 
-# Aspetto
+### Aspetto
 
 Ciò che sappiamo del suo aspetto è solamente ciò che ci è permesso da lui vedere: porta una tunica o un mantello scuri, che lo coprono per intero, e una maschera di ferro che gli cela il volto. Avvicinandosi, oltre la maschera è possibile scorgere due occhi scuri e perforanti. 
 
