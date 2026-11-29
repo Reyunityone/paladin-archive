@@ -26,6 +26,7 @@ La Sacra Inquisizione ha una struttura gerarchica semplice, per cui a capo vi è
 L'Inquisizione è stata recentemente sciolta dall'ex Patriarca, resosi conto che le azioni compiute negli ultimi due anni dalla suddetta organizzazione abbiano portato più grane da risolvere che effettive soluzioni, scatenando così l'ira dell'Inquisitore. Il Primo ha quindi rapito il Patriarca, a seguito di un'accesa discussione, e si è ritirato a Città Clericale, dove ha eretto una barriera impenetrabile grazie al potere della Fiamma di Ewylion. Per via del miracolo fatto, l'Inquisitore è stato eletto Patriarca ed è attualmente a capo della Chiesa di Ewylion (in cui ha ammesso di nuovo Madre Delphine). 
 La Spedizione è attualmente in attesa di attaccare Città Clericale, liberare il Patriarca e uccidere una volta per tutte l'Inquisitore.
 
-### Incontri con la Spedizione
-Il Primo Inquisitore visitava regolarmente la Spedizione prima dei recenti avvenimenti, non sappiamo se per curiosità o per controllare il nostro operato e quello di Padre Ahryn (ex Void).
+> Sappiamo che Augustus, l'attuale corpo di Gregor, ha qualche genere di legame col Primo Inquisitore: al nostro ultimo pranzo a Città Centrale, Augustus si è presentato a noi chiedendoci con una certa solerzia di uccidere il Primo Inquisitore. Per citare le sue parole "Lo voglio vedere aperto come il maiale qual'è", a cui alcuni membri della Spedizione hanno assentito. A mio avviso, nonostante l'odio che ci possa spingere ad agire, non è dignitoso dargli una fine del genere. Non possiamo ( e non dobbiamo) abbassarci al suo livello.
+
+
 [Sigillato: Informazioni aggiuntive](solomon-alighard.md)
