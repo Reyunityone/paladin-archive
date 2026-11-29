@@ -3,7 +3,7 @@ Ex Voce delle Vie, Fiamma di Ewylion
 
 # Ezekyel Alighard
 
-Ex Voce delle Vie dell'Ordine Clericale e Fiamma di Ewylion, Ezekyel Alighard era un uomo retto e giusto, portatore della Carezza di Ewylion e responsabile dei membri della Spedizione dell'Ordine Clericale. Recentemente, imprigionato ingiustamente dal [Primo Inquisitore](docs/persone/primo-inquisitore.md)
+Ex Voce delle Vie dell'Ordine Clericale e Fiamma di Ewylion, Ezekyel Alighard era un uomo retto e giusto, portatore della Carezza di Ewylion e responsabile dei membri della Spedizione dell'Ordine Clericale. Recentemente, imprigionato ingiustamente dal [Primo Inquisitore](primo-inquisitore.md).
 
 
 Status
