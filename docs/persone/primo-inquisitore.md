@@ -23,6 +23,7 @@ Come scritto sopra, la Sacra Inquisizione è stata riformata (e più tardi ridis
 
 La Sacra Inquisizione ha una struttura gerarchica semplice, per cui a capo vi è il Primo Inquisitore e alle sue dipendenze vi sono tutti gli altri inquisitori. Tutti gli inquisitori portano una maschera ( Primo Inquisitore compreso) che, a quanto ne sappiamo, deve essere incantata e/o oggetto di particolare importanza: durante il suo periodo in quanto Inquisitore, Padre Ahryn dell'Ordine Clericale non permetteva a nessuno di toccare e tantomeno di rimuovere la propria mschera (non siamo sicuri se fosse effettivamente removibile), affermando che ne andasse della sua vita. Sospettiamo che la maschera contenesse la sua stessa anima, messa al servizio del Primo Inquisitore. 
 
+### Tempi Recenti
 L'Inquisizione è stata recentemente sciolta dall'ex Patriarca, resosi conto che le azioni compiute negli ultimi due anni dalla suddetta organizzazione abbiano portato più grane da risolvere che effettive soluzioni, scatenando così l'ira dell'Inquisitore. Il Primo ha quindi rapito il Patriarca, a seguito di un'accesa discussione, e si è ritirato a Città Clericale, dove ha eretto una barriera impenetrabile grazie al potere della Fiamma di Ewylion. Per via del miracolo fatto, l'Inquisitore è stato eletto Patriarca ed è attualmente a capo della Chiesa di Ewylion (in cui ha ammesso di nuovo Madre Delphine). 
 La Spedizione è attualmente in attesa di attaccare Città Clericale, liberare il Patriarca e uccidere una volta per tutte l'Inquisitore.
 
