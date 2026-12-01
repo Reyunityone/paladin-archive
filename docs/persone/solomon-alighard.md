@@ -32,7 +32,7 @@ Revrie Alighard
 ---
 ### Aspetto
 A seguito del discorso conseguito a Hope, Solomon si è tolto davanti a noi la maschera Inquisitoriale e ci ha apertamente mostrato il suo volto. In tutto e per tutto, rassomiglia il gemello, Ezekyel Alighard. Non dev'essere difficile confonderli. 
-> (*sembra una nota abbozzata di fretta, come sovrappensiero*) Credo che siamo alcuni dei pochi ad aver visto il Primo Inquisitore in volto ed essere sopravvissuti per raccontarlo. E' strano essere in grado di collegare un viso al suo nome. -Boreas
+> (*sembra una nota abbozzata di fretta, come sovrappensiero*) Credo che siamo alcuni dei pochi ad aver visto il Primo Inquisitore in volto ed essere sopravvissuti per raccontarlo. E' strano essere in grado di collegare un viso al suo nome. *-Boreas*
 
 ### Biografia
 Solomon Alighard (attuale Patriarca e ex-Primo Inquisitore) è il gemello di Ezekyel Alighard e il fratello di Augustus Alighard. Tutti e tre fanno parte del ramo principale ancora in vita della Famiglia Alighard. 
@@ -57,7 +57,7 @@ A quel punto Solomon avrà già tagliato le teste di molti alti ufficiali della 
 
 Qualora il piano dovesse fallire e la barriera dovesse cadere prima che noi fossimo in grado di distruggere quante più forze non morte possibile, Solomon agirà per prevenire il disastro, bruciando chiunque e qualunque cosa si trovi all'interno di Città Clericale. 
 
-> Su insistenza di Madre Delphine, Solomon ci ha concesso un suo ultimo desiderio: salutare Padre Ezekyel. -Boreas
+> Su insistenza di Madre Delphine, Solomon ci ha concesso un suo ultimo desiderio: salutare Padre Ezekyel. *-Boreas*
 
 ---
 
@@ -67,4 +67,4 @@ Assieme a tutto ciò che ci ha rivelato di sé, Solomon ci ha rivelato la verit�
 Hope è una contea ai confini di Navimbur, creduta estinta dopo un cataclisma e perduta dimora di Volstagg Alighard Bonaventura, suo legittimo padrone.
 Hope pare essere una terra consacrata e Solomon ci ha dimostrato (lì trasportandoci per parlarci) che le persone "uccise" dall'Inquisizione, in verità venivano portate lì e protette dagli occhi indiscreti di Città Clericale. Hope è una cittadina fiorente e viva, che conta poche centinaia di abitanti. Abbiamo lì incontrato la madre di Madre Delphine, creduta morta fino a quel momento, e le tombe di Remo Bonaventura ed Ezekyel Alighard, con la giusta data di nascita e una dedica da parte del fratello Solomon. Attualmente Hope è protetta da un incantesimo, che svanirà poco dopo la morte dell'Inquisitore.
 
-> Solomon ci ha rivelato che vorrebbe che Hope continuasse a prosperare e a crescere. L'ultima e legittima erede di Hope è il Cavaliere Scelto Boreas Bonaventura, ultima discendente di Volstagg Bonaventura Alighard. -Boreas
+> Solomon ci ha rivelato che vorrebbe che Hope continuasse a prosperare e a crescere. L'ultima e legittima erede di Hope è il Cavaliere Scelto Boreas Bonaventura, ultima discendente di Volstagg Bonaventura Alighard. *-Boreas*
