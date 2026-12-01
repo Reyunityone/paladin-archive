@@ -8,6 +8,7 @@ Sono passate più volte sotto i riflettori le presunte, o confermate, relazioni 
 
 Status
 : Morta
+
 Luogo e data di morte
 : Cittadella di Folbon, 07-Esiliéon-500 d.C.
 
