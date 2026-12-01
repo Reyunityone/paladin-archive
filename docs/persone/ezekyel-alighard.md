@@ -9,5 +9,5 @@ Ex Voce delle Vie dell'Ordine Clericale e Fiamma di Ewylion, Ezekyel Alighard er
 Status
 : Morto 
 
-Data e luogo di morte
+Luogo e data di morte
 : Città Centrale, 500 d.C
