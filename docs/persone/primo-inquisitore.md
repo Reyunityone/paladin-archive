@@ -6,7 +6,7 @@ Patriarca della Chiesa di Ewylion, Fiamma di Ewylion
 Ex capo della Sacra Inquisizione, riformata il 9 di Origun del 498 d.C. dall'ex Patriarca, attualmente copre il ruolo di Patriarca a seguito del rapimento dello stesso e del Miracolo compiuto grazie alla Fiamma di Ewylion a Città Clericale. Gelido, spietato e potente, il Primo Inquisitore, in quanto tale, non teme nulla e 
 nessuno, agendo solo e unicamente per il tornaconto proprio e dell'Organizzazione a cui era a capo.
 
-> Alle volte, ha dimostrato uno spiccato e diabolico senso dell'umorismo, atto a fare breccia all'interno della propria vittima e renderla vulnerabile. Il Primo Inquisitore apprezzava particolarmente sfruttare le debolezze morali di chi gli stava davanti. -Boreas
+> Alle volte, ha dimostrato uno spiccato e diabolico senso dell'umorismo, atto a fare breccia all'interno della propria vittima e renderla vulnerabile. Il Primo Inquisitore apprezzava particolarmente sfruttare le debolezze morali di chi gli stava davanti. *-Boreas*
 
 Identità
 : Sconosciuta
@@ -25,7 +25,7 @@ Ciò che sappiamo del suo aspetto è solamente ciò che ci è permesso da lui ve
 L'Inquisizione è stata recentemente sciolta dall'ex Patriarca, resosi conto che le azioni compiute negli ultimi due anni dalla suddetta organizzazione abbiano portato più grane da risolvere che effettive soluzioni, scatenando così l'ira dell'Inquisitore. Il Primo ha quindi rapito il Patriarca, a seguito di un'accesa discussione, e si è ritirato a Città Clericale, dove ha eretto una barriera impenetrabile grazie al potere della Fiamma di Ewylion. Per via del miracolo fatto, l'Inquisitore è stato eletto Patriarca ed è attualmente a capo della Chiesa di Ewylion (in cui ha ammesso di nuovo Madre Delphine). 
 La Spedizione è attualmente in attesa di attaccare Città Clericale, liberare il Patriarca e uccidere una volta per tutte l'Inquisitore.
 
-> Sappiamo che Augustus, l'attuale corpo di Gregor, ha qualche genere di legame col Primo Inquisitore: al nostro ultimo pranzo a Città Centrale, Augustus si è presentato a noi chiedendoci con una certa solerzia di uccidere il Primo Inquisitore. Per citare le sue parole "Lo voglio vedere aperto come il maiale qual'è", a cui alcuni membri della Spedizione hanno assentito. A mio avviso, nonostante l'odio che ci possa spingere ad agire, non è dignitoso dargli una fine del genere. Non possiamo ( e non dobbiamo) abbassarci al suo livello. -Boreas
+> Sappiamo che Augustus, l'attuale corpo di Gregor, ha qualche genere di legame col Primo Inquisitore: al nostro ultimo pranzo a Città Centrale, Augustus si è presentato a noi chiedendoci con una certa solerzia di uccidere il Primo Inquisitore. Per citare le sue parole "Lo voglio vedere aperto come il maiale qual'è", a cui alcuni membri della Spedizione hanno assentito. A mio avviso, nonostante l'odio che ci possa spingere ad agire, non è dignitoso dargli una fine del genere. Non possiamo ( e non dobbiamo) abbassarci al suo livello. *-Boreas*
 
 
 [Sigillato: Informazioni aggiuntive](solomon-alighard.md)
