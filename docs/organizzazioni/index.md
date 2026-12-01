@@ -4,3 +4,5 @@ Qui sono raccolti i manoscritti in nostro possesso riguardanti le organizzazioni
 [L'ombra](ombra.md)
 
 [I demoni](demoni.md)
+
+[La Sacra Inquisizione](sacra-inquisizione.md)
