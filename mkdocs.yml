@@ -45,14 +45,21 @@ plugins:
 # QUI VANNO AGGIUNTE TUTTE LE PAGINE CHE DEVONO APPARIRE IN NAVIGAZIONE
 nav:
     - Home: index.md
-    - Persone:
-          - persone/index.md
-          - Primo Inqusitore: persone/primo-inquisitore.md
-          - Isabela De Berry: persone/isabela-deberry.md
-          - John Morriver: persone/john-morriver.md
-          - Ezekyel Alighard: persone/ezekyel-alighard.md
+    - Entità:
+          - Persone:
+                - entita/persone/index.md
+                - Primo Inqusitore: entita/persone/primo-inquisitore.md
+                - Isabela De Berry: entita/persone/isabela-deberry.md
+                - John Morriver: entita/persone/john-morriver.md
+                - Ezekyel Alighard: entita/persone/ezekyel-alighard.md
+          - Divinità:
+                - entita/divinita/index.md
+                - Igrion: entita/divinita/igrion.md
+                - Re Asket: entita/divinita/re-asket.md
+          - Demoni:
+                - entita/demoni/index.md
+                - Arklas: entita/demoni/arklas.md
     - Organizzazioni:
-         - organizzazioni/index.md
-         - L'Ombra: organizzazioni/ombra.md
-         - I demoni: organizzazioni/demoni.md
-         - La Sacra Inquisizione: organizzazioni/sacra-inquisizione.md
+          - organizzazioni/index.md
+          - L'Ombra: organizzazioni/ombra.md
+          - La Sacra Inquisizione: organizzazioni/sacra-inquisizione.md
