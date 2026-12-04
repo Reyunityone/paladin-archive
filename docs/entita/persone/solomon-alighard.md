@@ -14,7 +14,7 @@ Anche i mostri meritano una morte dignitosa.
 
 ## **Legami conosciuti**
 
-Ezekyel Alighard 
+[Ezekyel Alighard](ezekyel-alighard.md)
 : *Gemello* 
 
 Augustus Alighard 
