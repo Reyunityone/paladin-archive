@@ -20,5 +20,8 @@ Recente data e luogo di morte
 Legami
 : Sorella Clelia *( fratellanza non di sangue)*,  [Solomon Alighard *(gemello)*](solomon-alighard.md), Augustus Alighard *(fratello)*, Malakia Alighard *(antenato)*
 
-## Biografia
+### Aspetto
+Ho solo vaghi ricordi della persona fisica di Padre Ezekyel, ma, da poche settimane a questa parte, ho potuto averne un'immagine più chiara, seppur non direttamente dal suo aspetto: [Solomon](solomon-alighard.md), il gemello di Ezekyel, ci ha mostrato il suo volto, che in tutto e per tutto rassomiglia quello di Padre Ezekyel.
+
+### Biografia
 I nostri resoconti, così come per [Solomon Alighard *(gemello)*](solomon-alighard.md), non risalgono a prima di circa diciotto anni fa, durante l'incendio di Navimbur. All'epoca, assieme ai fratelli [Solomon](solomon-alighard.md) e Augustus, Ezekyel faceva parte della prima configurazione della Sacra Inquisizione e si trovava alla città portuale di Navimbur.
