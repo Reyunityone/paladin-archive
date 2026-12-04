@@ -11,3 +11,5 @@ Status
 
 Luogo e data di morte
 : Città Centrale, 500 d.C
+
+[Sigillato: Informazioni aggiuntive](ezekyel-alighard-sigillato.md)
