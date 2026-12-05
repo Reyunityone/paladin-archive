@@ -1,4 +1,4 @@
-I semi dell'oscurità
+Un mazzo di problemi
 { .blazon }
 
 # L'Ombra
