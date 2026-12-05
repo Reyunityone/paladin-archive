@@ -14,3 +14,5 @@ I semi delle carte, poi, indicano di che branca dell'Ombra fa parte il possessor
 
 - ♥︎: Il seme di Cuori simboleggia l'élite a capo dell'Ombra.
 - ♠︎: Il seme di Picche simboleggia la forza militare dell'Ombra. Alle nuove reclute dell'Ombra viene solitamente data la carta dell'asso di picche.
+- ◆︎: Il seme di Quadri simboleggia il reparto infiltrazione e corruzione.
+- ♣: Il seme di Fiori indica il reparto ricerca e sviluppo dell'Ombra.
