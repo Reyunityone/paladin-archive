@@ -11,7 +11,9 @@ Status
 
 ## Biografia
 
-John Morriver è stato il pirata più influente prima della salita al potere di Re Taritas. Diversamente dal suo successore, egli portava avanti una politica isolazionista e oppositoria nei confronti delle altre Realtà Politiche, promuovendo la razzia indiscriminata e il controllo violento dei mari.
+John Morriver è stato il pirata più influente prima della salita al potere di Re Taritas. Diversamente dal suo successore, egli porterà avanti una politica isolazionista e oppositoria nei confronti delle altre Realtà Politiche, promuovendo la razzia indiscriminata e il controllo violento dei mari.
 Morriver capitanava una discreta armata navale, di cui faceva parte anche il Canto della Sirena (la nave dell'ex-marito del capitano maggiore [Isabela](isabela-deberry.md)) e il Dragone, l'ammiraglia della flotta e vascello personale di Morriver.
 
 ### La ricerca del disequilibrio
+
+Non è ben chiara la ragione, ma durante la sua vita John Morriver si interesserà agli oggetti in grado di intaccare e distruggere gli Artefatti dell'Equilibrio. Riuscirà ad ottenere l'ubicazione esatta di questi oggetti, che riporterà sul suo diario. Attualmente John Morriver pare aver perso completamente interesse per questa ricerca.
