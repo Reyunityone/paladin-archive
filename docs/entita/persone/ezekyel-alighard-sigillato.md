@@ -1,4 +1,4 @@
-password: solomon
+password: api frizzole
 
 Fiamma di Ewylion, ex-Voce delle Vie, gemello di Solomon Alighard
 { .blazon }
