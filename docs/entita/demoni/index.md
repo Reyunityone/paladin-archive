@@ -19,7 +19,7 @@ Terzo Anello
 
 - [Arklas](arklas.md)(Demone Maggiore)
 - Sir Argumos: un demone minore al servizio di Arklas che si dilettava nell'offrire patti ai membri della spedizione. E' morto insieme al capitano Isabela per mano di Arklas.
-- Il divoratore: un demone minore che era prigioniero sotto a Dargherna, è stato liberato da alcuni membri della spedizione tratti in inganno durante l'epidemia della Morte Bianca. Una parte di lui era contenuta in Simon Ashen, parte che avrebbe dovuto consumarlo e sfruttare il suo corpo per riformarsi. Morto per mano di Walfinas Pennen, Rodrigo Herrera ed Icarus Solem.
+- [Il divoratore](il-divoratore.md): un demone minore che era prigioniero sotto a Dargherna, è stato liberato da alcuni membri della spedizione tratti in inganno durante l'epidemia della Morte Bianca. Una parte di lui era contenuta in Simon Ashen, parte che avrebbe dovuto consumarlo e sfruttare il suo corpo per riformarsi. Morto per mano di Walfinas Pennen, Rodrigo Herrera ed Icarus Solem.
 
 > Sappiamo con certezza che la comparsa dei demoni minori sul piano di Rhymil porta con se eventi catastrofici legati alla natura del demone stesso. Ad esempio, la liberazione del divoratore ha portato a diverse calamità naturali, tutte collegate al concetto di "consumare". E' per questa ragione che i cacciatori di demoni della spedizione tutt'ora suppongono che sia possibile la ricomparsa de "L'untore", un demone minore legato alle malattie, a causa dell'epidemia fuori controllo di città centrale. -NR
 
