@@ -21,6 +21,11 @@ Terminata la rivolta di Tritas, Isabela avrà un breve ma intenso confronto con 
 
 Isabela si imbarcherà a sua insaputa sullo Smeraldo Nero, quando questo era ancora capitanato dal demone [Arklas](../demoni/arklas.md). Dopo un viaggio ai limiti della realtà, dove la capitana otterrà diverse informazioni in merito al demone, ella riuscirà a scappare alle grinfie della bestia. Ma solamente grazie al sacrificio della sua prima ufficiale e cara amica, che si sacrificherà sposando [Arklas](../demoni/arklas.md).
 
+### La morte
+
+Il 07-Esiliéon-500 d.C., dopo che il [demone](../demoni/index.md) minore Sir Argumos riuscirà a recuperare l'ultimo dei frammenti corallini nei quali era rinchiusa la coscienza di [Arklas](../demoni/arklas.md), quest'ultimo verrà evocato sul piano materiale.
+Dopo aver offerto a Isabela di diventare la sua prima ufficiale, al rifiuto di questa, [Arklas](../demoni/arklas.md) le spezzerà l'osso del collo, uccidendola.
+
 ## Lo Smeraldo Nero
 
 Ex nave di [Arklas](../demoni/arklas.md). Viene ereditata da Isabela dopo che il demone viene sconfitto per la prima volta.
@@ -31,8 +36,3 @@ Isabela utilizzerà per anni lo Smeraldo Nero come sua nave ammiraglia, finché 
 Collana che era in possesso del Capitano Maggiore Isabela prima che questa venisse uccisa da [Arklas](../demoni/arklas.md).
 La collana era stata data ad Isabela dal suo ex marito, che faceva parte della ciurma di [John Morriver](john-morriver.md). In realtà, era tutto un piano di [John Morriver](john-morriver.md) stesso, che voleva sfruttare Isabela per nascondere la collana in piena vista.
 Isabela donerà una delle quattro perle blu che si trovavano sulla collana alla figlia Anamaria. Dopo la morte di quest'ultima, la perla verrà trafugata e utilizzata per intaccare Ewyn e Fedon.
-
-## La morte
-
-Il 07-Esiliéon-500 d.C., dopo che il [demone](../demoni/index.md) minore Sir Argumos riuscirà a recuperare l'ultimo dei frammenti corallini nei quali era rinchiusa la coscienza di [Arklas](../demoni/arklas.md), quest'ultimo verrà evocato sul piano materiale.
-Dopo aver offerto a Isabela di diventare la sua prima ufficiale, al rifiuto di questa, [Arklas](../demoni/arklas.md) le spezzerà l'osso del collo, uccidendola.
