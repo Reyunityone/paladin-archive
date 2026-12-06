@@ -34,5 +34,5 @@ Isabela donerà una delle quattro perle blu che si trovavano sulla collana alla 
 
 ## La morte
 
-Il 07-Esiliéon-500 d.C., dopo che il [demone](../demoni/index.md) minore Sir Argumos riuscirà a recuperare l'ultimo dei frammenti corallini nei quali era rinchiusa la coscienza di Arklas, quest'ultimo verrà evocato sul piano materiale.
-Dopo aver offerto a Isabela di diventare la sua prima ufficiale, al rifiuto di questa, Arklas le spezzerà l'osso del collo, uccidendola.
+Il 07-Esiliéon-500 d.C., dopo che il [demone](../demoni/index.md) minore Sir Argumos riuscirà a recuperare l'ultimo dei frammenti corallini nei quali era rinchiusa la coscienza di [Arklas](../demoni/arklas.md), quest'ultimo verrà evocato sul piano materiale.
+Dopo aver offerto a Isabela di diventare la sua prima ufficiale, al rifiuto di questa, [Arklas](../demoni/arklas.md) le spezzerà l'osso del collo, uccidendola.
