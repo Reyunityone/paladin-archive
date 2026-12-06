@@ -9,4 +9,4 @@ Qui sono conservati i manoscritti che alcuni paladini della Spedizione hanno cre
 
 - [Organizzazioni](../organizzazioni/index.md): organizzazioni che influenzano Rhymil di cui siamo a conoscenza.
 
--[Oggetti](../oggetti/index.md): oggetti importanti che abbiamo catalogato.
+- [Oggetti](../oggetti/index.md): oggetti importanti che abbiamo catalogato.
