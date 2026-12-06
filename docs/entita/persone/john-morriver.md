@@ -17,3 +17,9 @@ Morriver capitanava una discreta armata navale, di cui faceva parte anche il Can
 ### La ricerca del disequilibrio
 
 Non è ben chiara la ragione, ma durante la sua vita John Morriver si interesserà agli oggetti in grado di intaccare e distruggere gli Artefatti dell'Equilibrio. Riuscirà ad ottenere l'ubicazione esatta di questi oggetti, che riporterà sul suo diario. Attualmente John Morriver pare aver perso completamente interesse per questa ricerca.
+
+### La ribellione di Taitas
+Stanchi dei soprusi e delle angherie di Morriver, un gruppo di pirati dissidenti si raccoglierà attorno alla figura del kiuth Taritas e darà inizio a una ribellione.
+La ribellione si concluderà con a sconfitta di John Morriver e con la sua disperata fuga nel Mare delle Nebbie, dove si pensava fosse morto. In realtà Morriver è riuscito a tornare dalle fosche acque, un'impresa considerata impossibile.
+
+## L'entrata tra i Custodi del Velo
