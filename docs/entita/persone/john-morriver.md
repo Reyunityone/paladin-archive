@@ -23,7 +23,7 @@ Non è ben chiara la ragione ma, durante la sua vita, John Morriver si interesse
 Stanchi dei soprusi e delle angherie di Morriver, un gruppo di pirati dissidenti si raccoglierà attorno alla figura del kiuth Taritas e darà inizio a una ribellione.
 La ribellione si concluderà con la sconfitta di John Morriver e con la sua disperata fuga nel Mare delle Nebbie, dove si pensava fosse morto. In realtà Morriver è riuscito a tornare dalle fosche acque, un'impresa considerata impossibile.
 
-## L'entrata tra i Custodi del Velo
+## Alla corte di Asket
 
 Per intercessione del Duca Umbrah ci è giunto un breve resoconto del viaggio di John Morriver nel Mare delle Nebbie.
 Scappato da Taritas tra le nebbie, in qualche modo, Morriver raggiungerà ancora in vita la corte di [Re Asket](../divinita/re-asket.md). Impressionato da questo risultato, il sovrano dei morti gli offrirà una posto tra le fila dei Custodi del Velo, un ordine di anime defunte votate al lieto trapasso del prossimo.
