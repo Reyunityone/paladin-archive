@@ -1,5 +1,7 @@
 password: api frizzole
 
+*(Tutta questa sezione è tenuta nascosta da Boreas, per il momento)*
+
 Fiamma di Ewylion, ex-Voce delle Vie, gemello di Solomon Alighard
 { .blazon }
 
