@@ -13,6 +13,26 @@ L'Ombra è caratterizzata da una gerarchia ben precisa, basata sulle carte di un
 I semi delle carte, poi, indicano di che branca dell'Ombra fa parte il possessore.
 
 - ♥︎: Il seme di Cuori simboleggia l'élite a capo dell'Ombra.
-- ♠︎: Il seme di Picche simboleggia la forza militare dell'Ombra. Alle nuove reclute dell'Ombra viene solitamente data la carta dell'asso di picche.
-- ◆︎: Il seme di Quadri simboleggia il reparto infiltrazione e corruzione dell'Ombra.
+- ♦: Il seme di Quadri simboleggia il reparto infiltrazione e corruzione dell'Ombra.
 - ♣: Il seme di Fiori simboleggia il reparto ricerca e sviluppo dell'Ombra.
+- ♠︎: Il seme di Picche simboleggia la forza militare dell'Ombra. Alle nuove reclute dell'Ombra viene solitamente data la carta dell'asso di picche.
+
+## Le figure dell'Ombra
+
+Una breve panoramica sulle figure dell'Ombra comparse fino ad ora.
+
+### Padre Vedrich
+
+Sull'Isola del Re Folle, la spedizione si è imbattuta in una chiesa eretica, abitata dallo spettro del suo ultimo sacerdote, il suddetto Padre Vedrich. La chiesa è stata identificata come, oltre al luogo dove Re Fredericus il folle è stato assassinato, anche come un avamposto ancestrale dell'Ombra.
+Nella chiesa erano presenti delle iscrizioni cifrate sulle pareti. Al momento non sono ancora state decodificate.
+
+### Asso di picche
+
+Carta ricevuta da Liv e che gli ha commissionato l'omicidio di Void.
+
+### Asso di fiori
+
+
+
+### Re di cuori
+
