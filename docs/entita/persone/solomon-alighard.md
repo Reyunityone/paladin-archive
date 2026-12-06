@@ -1,4 +1,4 @@
-password: solomon
+password: api frizzole
 
 Primo Inquisitore
 { .blazon}
