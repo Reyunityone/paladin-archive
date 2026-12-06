@@ -36,7 +36,7 @@ Durante un pranzo tra Paladini, Chierici e Pirati, uno dei commensali ha ricevut
 Sulla lettera era riportata, parafrasando, la frase: “Un omaggio da parte dell’Ombra, vedete voi se questa informazione è vera o falsa.”
 Assieme alla lettera viaggiava un documento ufficiale rilasciato da un certo Cardinale Victor Hemling, che progettava di costruire una cattedrale a Navimbur. Con la cattedrale, il vescovo intendeva far costruire anche un complesso di edifici adibito a botteghe e abitazioni, le quali, pensava di poter vendere a buon prezzo.
 
-> Un altro dei numerosi tentativi dell'Ombra per provare ad aumentare la nostra fiducia nei loro confronti. Non so perché vogliano farci passare dalla loro parte, ma finora ci hanno provato davvero ardentemente. *- Hermes*
+> Un altro dei numerosi tentativi dell'Ombra per provare ad aumentare la nostra fiducia nei loro confronti. Non so perché vogliano farci passare dalla loro parte, ma finora ci hanno provato davvero ardentemente. *- Hermes C.*
 
 ### Re di cuori
 
