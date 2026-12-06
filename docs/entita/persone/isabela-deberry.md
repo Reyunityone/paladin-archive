@@ -3,7 +3,7 @@ La Sirena
 
 # Isabela De Berry
 
-Capitano maggiore della Nuova Fratellanza dei pirati e donna fidata di Re Taritas. Isabela è stata una figura di spicco all'interno della Spedizione, fino alla sua morte per mano del [demone](../organizzazioni/demoni.md) maggiore Arklas.
+Capitano maggiore della Nuova Fratellanza dei pirati e donna fidata di Re Taritas. Isabela è stata una figura di spicco all'interno della Spedizione, fino alla sua morte per mano del [demone](../organizzazioni/demoni.md) maggiore [Arklas](../demoni/arklas.md).
 Sono passate più volte sotto i riflettori le presunte, o confermate, relazioni sentimentali del Capitano Isabela, tra le quali spicca quella con il Primo Paladino.
 
 Status
