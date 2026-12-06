@@ -40,5 +40,5 @@ Assieme alla lettera viaggiava un documento ufficiale rilasciato da un certo Car
 
 ### Re di cuori
 
-Carta ritrovata sul cadavere del Capitano Alexander Deimont, dopo che questi è stato assassinato da quello che credevamo essere Leonard Winford, il suo braccio destro. In realtà Leonard era stato ucciso tempo prima e il suo posto era stato preso da un mutaforma al servizio del Re di Cuori.
+Carta ritrovata sul cadavere del Capitano Alexander Deimont dopo che questi è stato assassinato da quello che credevamo essere Leonard Winford, il suo braccio destro. In realtà, Leonard era stato ucciso tempo prima e il suo posto era stato preso da un mutaforma al servizio del Re di Cuori.
 L'arma del delitto utilizzata per uccidere Deimont era un pugnale magico in grado di potenziare l'effetto dei veleni. Il pugnale è stato perso di mano dal mutaforma ed è rimasto sulla scena del delitto, venendo così recuperato dalla Spedizione. A Dargherna siamo stati più volte attaccati da plotoni dell'Ombra che pretendevano la restituzione dell'arma.
