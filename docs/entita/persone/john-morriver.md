@@ -16,10 +16,16 @@ Morriver capitanava una discreta armata navale, di cui faceva parte anche il Can
 
 ### La ricerca del disequilibrio
 
-Non è ben chiara la ragione, ma durante la sua vita John Morriver si interesserà agli oggetti in grado di intaccare e distruggere gli Artefatti dell'Equilibrio. Riuscirà ad ottenere l'ubicazione esatta di questi oggetti, che riporterà sul suo diario. Attualmente John Morriver pare aver perso completamente interesse per questa ricerca.
+Non è ben chiara la ragione ma, durante la sua vita, John Morriver si interesserà agli oggetti in grado di intaccare e distruggere gli Artefatti dell'Equilibrio. Riuscirà ad ottenere l'ubicazione esatta di questi oggetti, che riporterà sul suo diario. Attualmente John Morriver pare aver perso completamente interesse per questa ricerca.
 
 ### La ribellione di Taitas
+
 Stanchi dei soprusi e delle angherie di Morriver, un gruppo di pirati dissidenti si raccoglierà attorno alla figura del kiuth Taritas e darà inizio a una ribellione.
-La ribellione si concluderà con a sconfitta di John Morriver e con la sua disperata fuga nel Mare delle Nebbie, dove si pensava fosse morto. In realtà Morriver è riuscito a tornare dalle fosche acque, un'impresa considerata impossibile.
+La ribellione si concluderà con la sconfitta di John Morriver e con la sua disperata fuga nel Mare delle Nebbie, dove si pensava fosse morto. In realtà Morriver è riuscito a tornare dalle fosche acque, un'impresa considerata impossibile.
 
 ## L'entrata tra i Custodi del Velo
+
+Per intercessione del Duca Umbrah ci è giunto un breve resoconto del viaggio di John Morriver nel Mare delle Nebbie.
+Scappato da Taritas tra le nebbie, in qualche modo, Morriver raggiungerà ancora in vita la corte di [Re Asket](../divinita/re-asket.md). Impressionato da questo risultato, il sovrano dei morti gli offrirà una posto tra le fila dei Custodi del Velo, un ordine di anime defunte votate al lieto trapasso del prossimo.
+Morriver otterrà i poteri e gli onori dei Custodi, tuttavia, sembrerebbe a causa delle azioni di Rey e Me'ber (ci sono pochi dettagli sulla vicenda) riuscirà a fuggire dalla Corte di Asket conservando in se il potere ricevuto.
+Tornato nel mondo dei vivi, Morriver utilizzerà il potere rubato per crearsi molteplici filatteri, diventando a tutti gli effetti un lich e per raccogliere attorno a sé un esercito di fantasmi furiosi, con il quale pianifica di spodestare [Asket](../divinita/re-asket.md) dal suo trono. Tra le file del suo esercito di spiriti spiccano il Re Folle Fredericus e sua moglie.
