@@ -23,8 +23,8 @@ Una breve panoramica sulle figure dell'Ombra comparse fino ad ora.
 
 ### Padre Vedrich
 
-Sull'Isola del Re Folle, la spedizione si è imbattuta in una chiesa eretica, abitata dallo spettro del suo ultimo sacerdote, il suddetto Padre Vedrich. La chiesa è stata identificata come, oltre al luogo dove Re Fredericus il folle è stato assassinato, anche come un avamposto ancestrale dell'Ombra.
-Nella chiesa erano presenti delle iscrizioni cifrate sulle pareti. Al momento non sono ancora state decodificate.
+Sull'Isola del Re Folle, la spedizione si è imbattuta in una chiesa eretica, abitata dallo spettro del suo ultimo sacerdote, il suddetto Padre Vedrich. La chiesa è stata identificata come un avamposto ancestrale dell'Ombra, oltre che come il luogo dove Re Fredericus il folle è stato assassinato.
+Nella chiesa erano presenti delle iscrizioni cifrate sulle pareti. Al momento tali iscrizioni non sono ancora state decodificate.
 
 ### Asso di picche
 
