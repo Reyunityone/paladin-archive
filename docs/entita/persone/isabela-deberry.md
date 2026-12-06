@@ -15,7 +15,7 @@ Luogo e data di morte
 ## Biografia
 
 Isabela De Berry inizierà la sua carriera nella pirateria quando sposerà uno dei capitani minori di [John Morriver](john-morriver.md). Il matrimonio sarà burrascoso e, durante la rivolta di Taritas, aiutata dalle altre donne della ciurma, Isabela coglierà l'occasione per organizzare un'insurrezione contro suo marito, uccidendolo e prendendo il controllo della sua nave, Il Canto della Sirena.
-Terminata la rivolta di Tritas, Isabela avrà un breve ma intenso confronto con la regina Kess, la quale pensava che la Sirena parteggiasse per John Morriver. Risolte le incomprensioni, le due diventeranno ottime "amiche".
+Terminata la rivolta di Tritas, Isabela avrà un breve ma intenso confronto con la regina Kess, la quale pensava che la Sirena parteggiasse per [John Morriver](john-morriver.md). Risolte le incomprensioni, le due diventeranno ottime "amiche".
 
 > Per queste virgolette Taritas potrebbe mettermi alla Ruota… o il Primo Paladino ai ceppi. *- Hermes C.*
 
@@ -29,7 +29,7 @@ Isabela utilizzerà per anni lo Smeraldo Nero come sua nave ammiraglia, finché 
 ## La Collana del Re degli elfi
 
 Collana che era in possesso del Capitano Maggiore Isabela prima che questa venisse uccisa da [Arklas](../demoni/arklas.md).
-La collana era stata data ad Isabela dal suo ex marito, che faceva parte della ciurma di John Morriver. In realtà, era tutto un piano di John Morriver stesso, che voleva sfruttare Isabela per nascondere la collana in piena vista.
+La collana era stata data ad Isabela dal suo ex marito, che faceva parte della ciurma di [John Morriver](john-morriver.md). In realtà, era tutto un piano di [John Morriver](john-morriver.md) stesso, che voleva sfruttare Isabela per nascondere la collana in piena vista.
 Isabela donerà una delle quattro perle blu che si trovavano sulla collana alla figlia Anamaria. Dopo la morte di quest'ultima, la perla verrà trafugata e utilizzata per intaccare Ewyn e Fedon.
 
 ## La morte
