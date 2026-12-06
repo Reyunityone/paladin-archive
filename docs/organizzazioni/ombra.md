@@ -32,7 +32,13 @@ Carta ricevuta da Liv e che gli ha commissionato l'omicidio di Void.
 
 ### Asso di fiori
 
+Durante un pranzo tra Paladini, Chierici e Pirati, uno dei commensali ha ricevuto una lettera accompagnata da questa carta.
+Sulla lettera era riportata, parafrasando, la frase: “Un omaggio da parte dell’Ombra, vedete voi se questa informazione è vera o falsa.”
+Assieme alla lettera viaggiava un documento ufficiale rilasciato da un certo Cardinale Victor Hemling, che progettava di costruire una cattedrale a Navimbur. Con la cattedrale, il vescovo intendeva far costruire anche un complesso di edifici adibito a botteghe e abitazioni, le quali, pensava di poter vendere a buon prezzo.
 
+> Un altro dei numerosi tentativi dell'Ombra per provare ad aumentare la nostra fiducia nei loro confronti. Non so perché vogliano farci passare dalla loro parte, ma finora ci hanno provato davvero ardentemente. *- Hermes*
 
 ### Re di cuori
 
+Carta ritrovata sul cadavere del Capitano Alexander Deimont, dopo che questi è stato assassinato da quello che credevamo essere Leonard Winford, il suo braccio destro. In realtà Leonard era stato ucciso tempo prima e il suo posto era stato preso da un mutaforma al servizio del Re di Cuori.
+L'arma del delitto utilizzata per uccidere Deimont era un pugnale magico in grado di potenziare l'effetto dei veleni. Il pugnale è stato perso di mano dal mutaforma ed è rimasto sulla scena del delitto, venendo così recuperato dalla Spedizione. A Dargherna siamo stati più volte attaccati da plotoni dell'Ombra che pretendevano la restituzione dell'arma.
