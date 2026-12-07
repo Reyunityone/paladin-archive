@@ -17,18 +17,13 @@ I semi delle carte, poi, indicano di che branca dell'Ombra fa parte il possessor
 - ♣: Il seme di Fiori simboleggia il reparto ricerca e sviluppo dell'Ombra.
 - ♠︎: Il seme di Picche simboleggia la forza militare dell'Ombra. Alle nuove reclute dell'Ombra viene solitamente data la carta dell'asso di picche.
 
-## Le figure dell'Ombra
+## Le carte dell'Ombra
 
-Una breve panoramica sulle figure dell'Ombra comparse fino ad ora.
-
-### Padre Vedrich
-
-Sull'Isola del Re Folle, la spedizione si è imbattuta in una chiesa eretica, abitata dallo spettro del suo ultimo sacerdote, il suddetto Padre Vedrich. La chiesa è stata identificata come un avamposto ancestrale dell'Ombra, oltre che come il luogo dove Re Fredericus il folle è stato assassinato.
-Nella chiesa erano presenti delle iscrizioni cifrate sulle pareti. Al momento tali iscrizioni non sono ancora state decodificate.
+Una breve panoramica sulle carte dell'Ombra che abbiamo visto fino ad ora.
 
 ### Asso di picche
 
-Carta ricevuta da Liv e che gli ha commissionato l'omicidio di Void.
+Carta ricevuta da Liv, Nuova Fratellanza dei Pirati, e che gli ha commissionato l'omicidio di Void (nome con la quale l'attuale Padre Ahryn dell'Ordine Clericale, via dell'Ordine e Giustizia, lavorava mentre sotto la giurisdizione della [Sacra Inquisizione](sacra-inquisizione.md))
 
 ### Asso di fiori
 
@@ -40,5 +35,22 @@ Assieme alla lettera viaggiava un documento ufficiale rilasciato da un certo Car
 
 ### Re di cuori
 
-Carta ritrovata sul cadavere del Capitano Alexander Deimont dopo che questi è stato assassinato da quello che credevamo essere Leonard Winford, il suo braccio destro. In realtà, Leonard era stato ucciso tempo prima e il suo posto era stato preso da un mutaforma al servizio del Re di Cuori.
-L'arma del delitto utilizzata per uccidere Deimont era un pugnale magico in grado di potenziare l'effetto dei veleni. Il pugnale è stato perso di mano dal mutaforma ed è rimasto sulla scena del delitto, venendo così recuperato dalla Spedizione. A Dargherna siamo stati più volte attaccati da plotoni dell'Ombra che pretendevano la restituzione dell'arma.
+Carta ritrovata sul cadavere del Capitano Cavaliere Alexander Deimont, dopo che questi è stato assassinato da quello che credevamo essere Leonard Winford, il suo braccio destro. In realtà, Leonard era stato ucciso tempo prima e il suo posto era stato preso da un mutaforma al servizio del Re di Cuori.
+L'arma utilizzata per uccidere il Capitano Deimont era un pugnale magico in grado di potenziare l'effetto dei veleni. Il pugnale è stato perso di mano dal mutaforma ed è rimasto sulla scena del delitto, venendo così recuperato dalla Spedizione. A Dargherna siamo stati più volte attaccati da plotoni dell'Ombra che pretendevano la restituzione dell'arma.
+
+## Figure legate all'Ombra
+Una panoramica delle persone legate all'Ombra finora incontrate.
+
+### Padre Vedrich
+
+Sull'Isola del Re Folle, la spedizione si è imbattuta in una chiesa eretica, abitata dallo spettro del suo ultimo sacerdote, il suddetto Padre Vedrich. La chiesa è stata identificata come un avamposto ancestrale dell'Ombra, oltre che come il luogo dove Re Fredericus il folle è stato assassinato.
+Nella chiesa erano presenti delle iscrizioni cifrate sulle pareti. Al momento tali iscrizioni non sono ancora state decodificate.
+
+## Altri contatti con l'Ombra
+Durante questi anni di Spedizione, come già scritto, più di qualche volta ci siamo ritrovati a dover affrontare o parlamentare con l'Ombra, onde evitare ripercussioni sui nostri compagni o su di noi direttamente. Più volte l'Ombra ha cercato un'alleanza con noi, offrendoci informazioni, potere o aiuto, ma sempre a seguito delle più svariate minacce fisiche. 
+
+### Dargherna
+Il 9 e il 10 di Origun abbiamo avuto alcuni dei nostri primi contatti con l'Ombra, a seguito dell'omicidio del Capitano Cavaliere Alexander Deimont: l'Ombra, come sopra citato, voleva reimpossessarsi del pugnale con cui aveva assassinato il Capitano, fino a quel momento in mano a un membro non specificato della Spedizione (di cui identità ancora non abbiamo idea). Dapprima, alcuni membri rappresentativi della stessa ( che, ormai, conosciamo bene, poiché sempre loro scendono tra i ranghi della Spedizione qualora l'Ombra volesse contattarci) hanno cercato di parlamentare, minacciandoci di ripercussioni se non avessimo consegnato il pugnale. Più tardi, la stessa sera, i plotoni dell'Ombra hanno attaccato la Spedizione e, il giorno successivo, hanno rapito alcuni dei membri della stessa, solo per torturarli e poi liberarli.
+Il pugnale è da allora sparito, ma non è mai finito (a quanto ne sappiamo) nelle mani dell'Ombra.
+
+> Inutile dire che a seguito della vista della tortura fisica di alcuni dei nostri compagni, nessuno di noi era particolarmente incline a collaborare con l'Ombra. Nonostante le allettanti offerte proposteci, trattare con l'Ombra è come trattare con mostro sopito, pronto ad azzannarti alla prima distrazione. *-Boreas*
