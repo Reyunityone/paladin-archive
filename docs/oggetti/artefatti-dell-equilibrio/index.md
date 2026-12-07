@@ -1,3 +1,5 @@
+I pilastri della Creazione
+{ .blazon }
 # Artefatti dell'Equilibrio 
 
 Gli Artefatti dell'Equilibrio sono una serie di oggetti magici di indicibile potenza che governano e regolano la stabilità di Rhymil. Intaccare, rovinare o far sparire uno degli Artefatti significa incrinare il delicato equilibrio su cui il nostro mondo si regge in piedi e causare, di norma, catastrofi naturali e disgrazie di ogni genere. 
