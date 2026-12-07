@@ -11,3 +11,5 @@ Da fonti recenti, abbiamo scoperto che la Carezza, non molto tempo fa, è stata 
 
 Gregor pare aver corrotto e brandito la Carezza durante il suo regno del terrore, imbevendola della magia caotica dovuta al proprio contatto con Ara'Ghelyn. Di recente, la Carezza è stata nuovamente purificata e riportata al suo stato originale, se non fosse che, se per caso tornasse nelle mani del suo iniziale proprietario, la corruzione la affligerebbe di nuovo, una volta per tutte. 
 Gregor pare assiduamente in cerca della Carezza, tanto da ignorare completamente la sua originaria arma, attualmente custodita al museo di Città Centrale, da cui però la sua alleata e complice (e probabilmente amante) Thalia ha sottratto il proprio arco. 
+
+> La mia personale teoria sul perché la Carezza non abbia voluto colpire la dea si lega strettamente a Gregor e al suo legame con Ara'Ghelyn: il mio dubbio è quello che ancora qualcosa nella Carezza riconosca Ara'Ghelyn come propria benefattrice e padrona e perciò non abbia la benché minima intenzione di ferirla. *-Boreas*
