@@ -18,4 +18,4 @@ Un archivio messo insieme dalla Delegazione dell'Ordine dei Paladini presente in
 - [Oggetti](oggetti/index.md): oggetti importanti che abbiamo catalogato.
 
 
-Questo archivio non contiene solo risposte, ma anche molte domande: queste sono le informazioni che siamo riusciti a raccogliere e siamo certi non siano nemmeno lontanamente complete. Saremo ben lieti di accogliere qualsiasi missiva che possa sovvenire alle nostre mancanze, così che questo lavoro non rimanga incompleto a lungo. Con ciò detto, i Paladini Calighe, Rellman e Bonaventura vi augurano buona lettura e sperano di chiarire la maggior parte dei vostri dubbi.
+*Questo archivio non contiene solo risposte, ma anche molte domande: queste sono le informazioni che siamo riusciti a raccogliere e siamo certi non siano nemmeno lontanamente complete. Saremo ben lieti di accogliere qualsiasi missiva che possa sovvenire alle nostre mancanze, così che questo lavoro non rimanga incompleto a lungo. Con ciò detto, i Paladini Calighe, Rellman e Bonaventura vi augurano buona lettura e sperano di chiarire la maggior parte dei vostri dubbi.*
