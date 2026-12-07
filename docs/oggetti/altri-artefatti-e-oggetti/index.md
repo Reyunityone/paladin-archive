@@ -1,3 +1,4 @@
 # Altri Artefatti e Oggetti
 
--[La Carezza di Ewylion](carezza-di-ewylion.md)
+Altri oggetti e artefatti rilevanti per gli avvenimenti attuali.
+- [La Carezza di Ewylion](carezza-di-ewylion.md)
