@@ -7,11 +7,8 @@ Gli Artefatti dell'Equilibrio sono una serie di oggetti magici di indicibile pot
 Gli Artefatti dell'Equilibrio sono i seguenti: 
 
 - La Pietra Madre, l'Artefatto più antico
-  
 - Ewyn e Fedon, la Sacra Spada e il Sacro Scudo
-  
 - L'Edemane, il Custode dei Segreti della Prima Arte
-  
 - Il Trono degli Abissi, il Cancello dell'Oltretomba
 
 ## Tempi recenti
