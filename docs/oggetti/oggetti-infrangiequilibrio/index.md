@@ -1,4 +1,5 @@
-Ciò che può intaccare il divino { .blazon }
+Ciò che può intaccare il divino
+{ .blazon }
 
 # Oggetti Infrangiequilibrio
 
