@@ -1,3 +1,6 @@
+La mano di Ewylion può essere piuma, ma anche ferro
+{ .blazon }
+
 # Carezza di Ewylion
 La Carezza di Ewylion è un'arma sacra di grande potenza, vista per la prima volta da noi in mano a [Padre Ezekyel](../entita/persone/ezekyel-alighard.md) alla formazione della Spedizione, nel 498 d.C. Ha la forma di una mazza da battaglia imbevuta di potere sacro e può essere brandita solo da coloro che sono degni.
 
