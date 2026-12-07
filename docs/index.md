@@ -7,6 +7,8 @@ Qui sono conservati i manoscritti che alcuni paladini della Spedizione hanno cre
 
 Un archivio messo insieme dalla Delegazione dell'Ordine dei Paladini presente in Spedizione, che renda pubbliche informazioni e elimini la compartimentazione della conoscenza. Contiene lo scibile di due anni di azioni sul campo, persone incontrate, mostruosità affrontate e organizzazioni con cui siamo entrati in contatto.
 
+**Di seguito, l'indice degli articoli principali:**
+
 - [Persone](entita/persone/index.md): persone importanti di cui siamo a conoscenza.
   
 - [Divinità](entita/divinita/index.md): divinità rilevanti per gli avvenimenti attuali.
