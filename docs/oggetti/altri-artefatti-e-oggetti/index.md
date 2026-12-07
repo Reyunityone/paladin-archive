@@ -1,4 +1,4 @@
-# Altri Artefatti e Oggetti
+# Altri Oggetti
 
 Altri oggetti e artefatti rilevanti per gli avvenimenti attuali.
 
