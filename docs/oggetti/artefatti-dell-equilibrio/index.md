@@ -5,9 +5,13 @@ I Pilastri della Creazione
 Gli Artefatti dell'Equilibrio sono una serie di oggetti magici di indicibile potenza che governano e regolano la stabilità di Rhymil. Intaccare, rovinare o far sparire uno degli Artefatti significa incrinare il delicato equilibrio su cui il nostro mondo si regge in piedi e causare, di norma, catastrofi naturali e disgrazie di ogni genere. 
 
 Gli Artefatti dell'Equilibrio sono i seguenti: 
+
 - La Pietra Madre, l'Artefatto più antico
+  
 - Ewyn e Fedon, la Sacra Spada e il Sacro Scudo
+  
 - L'Edemane, il Custode dei Segreti della Prima Arte
+  
 - Il Trono degli Abissi, il Cancello dell'Oltretomba
 
 ## Tempi recenti
