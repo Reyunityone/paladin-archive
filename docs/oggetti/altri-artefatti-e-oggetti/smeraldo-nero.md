@@ -1,0 +1,17 @@
+Il Vascello Maledetto
+{ .blazon }
+
+# Lo Smeraldo Nero 
+Vascello dalla carena nera capitanato, fino a poco tempo prima della sua dipartita, dal [Capitano Maggiore Isabela De Berry](../../entita/persone/isabela-deberry.md). Attualmente nascosto in un luogo segreto, di cui sono a conoscenza l'attuale Re dei Pirati Taritas, il Primo Paladino Teodor Kilkan e la Cacciatrice di Demoni Sereya conoscono l'ubicazione; lo Smeraldo Nero pare essere indistruttubile, come dimostrato dai vari tentativi di Re Taritas di affondarla o bruciarla (di cui ognuno si è rivelato un buco nell'acqua).
+
+La nave, prima che al [Capitano Isabela](../../entita/persone/isabela-deberry.md), è appartenuta al [Demone Maggiore Arklas](../../entita/demoni/arklas.md): lo stesso vascello, in verità, si tratta di un'estensione del potere di [Arklas](../../entita/demoni/arklas.md) stesso, che, attualmente, sta facendo di tutto per impossessarsene di nuovo. 
+Lo Smeraldo è stata originariamente sottratta al [Demone](../../entita/demoni/arklas.md) dalla [Capitana](../../entita/persone/isabela-deberry.md) al momento della sua sparizione da questo piano di esistenza. 
+
+> Ho vaghi ricordi della Smeraldo Nero, su cui la Capitana Isabela ci ha tanto gentilmente dato un passaggio verso l'Isola della Nuova Fratellanza: un vascello magnifico, corvino e lucente come le piume di un volatile. Non fosse stato per il mio mal di mare, credo avrei potuto apprezzarne di più il ponte e la brezza marina che vi soffiava. *-Boreas*
+
+## Il Primo viaggio sulla Smeraldo
+
+Il primo viaggio della [Capitana Maggiore](../../entita/persone/isabela-deberry.md) sulla Smeraldo è avvenuto quando ancora [Isabela](../../entita/persone/isabela-deberry.md) non era altro che un umile piratessa e la nave era ancora sotto il controllo di [Arklas](../../entita/demoni/arklas.md). La [Capitana](../../entita/persone/isabela-deberry.md) era stata ingaggiata (assieme a un chierico e un mago, di cui non conosciamo le identità) per salpare su di una nave in cerca di un tesoro. 
+Il viaggio pareva non avere mai fine e l'equipaggio cambiava di giorno in giorno; allo stesso tempo, nessuno dei tre, per tutti i giorni passati sulla nave, era mai riuscito a incontrare il capitano della stessa, ma solo il suo primo ufficiale: il primo ufficiale (che poi scopriranno essere [Arklas](../../entita/demoni/arklas.md) stesso), un uomo del tutto inespressivo, spesso e volentieri li convocava nella sua cabina, che a sua volta cambiava in base alla persona che vi entrava ( la [Capitana Isabela](../../entita/persone/isabela-deberry.md) vedeva un uomo ricco e una stanza piena di tesori, mentre il chierico vedeva un uomo pio e una stanza carica di simboli sacri). 
+Involontariamente, i tre sono riusciti a sfuggire da questa strana situazione a seguito di un alterco tra la [Capitana Isabela](../../entita/persone/isabela-deberry.md) e il sopracitato chierico: [Isabela](../../entita/persone/isabela-deberry.md) pare aver ferito il secondo, coincidentalmente creando un portale che li avrebbe portati su di un'isola nebbiosa, dove avrebbero trovato le tombe di tutto l'equipaggio della Smeraldo Nero. 
+Assieme alle tombe della ciurma, sull'isola il gruppo ha incontrato la scomparsa Prima Ufficiale del [Capitano Isabela](../../entita/persone/isabela-deberry.md), che più tardi avrebbe sposato [Arklas](../../entita/demoni/arklas.md) per garantire la libertà della [Capitana](../../entita/persone/isabela-deberry.md) e dei suoi compagni. Da quel momento in poi, non si avranno più notizie della suddetta prima ufficiale.
