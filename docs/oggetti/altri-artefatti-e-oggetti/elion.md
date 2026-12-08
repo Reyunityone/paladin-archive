@@ -15,3 +15,5 @@ Lì, la manifestazione fisica della mente della mente dell'Antico Druido ci avev
 > E' stato come toccare il mignolo del piede di Ewylion. *-Hermes C.*
 
 > Idiota. *-Boreas*
+
+> Che invidia! *-NR*
