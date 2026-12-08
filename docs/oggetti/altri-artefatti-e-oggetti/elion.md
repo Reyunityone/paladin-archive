@@ -1,3 +1,6 @@
+Luce dell'Alba
+{ .blazon }
+
 # Elion
 Elion è la spada che il Tenente Gerard Holdren dell'Ordine dei Paladini porta alla cinta al giorno d'oggi. 
 E' un artefatto magico e senziente, dalla propria e distinta opinione, apparso per la prima volta al Tenente (al tempo Primo Capo Holdren) durante la prima battaglia per l'imprigionamento del [Divoratore](../../entita/demoni/il-divoratore.md). 
