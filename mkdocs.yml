@@ -48,11 +48,14 @@ nav:
     - Entità:
           - Persone:
                 - entita/persone/index.md
-                - Primo Inqusitore: entita/persone/primo-inquisitore.md
+                - Alexander Deimont: entita/persone/alexander-deimont.md
+                - Augustus Alighard: entita/persone/augustus-alighard.md
+                - Ezekyel Alighard: entita/persone/ezekyel-alighard.md
                 - Isabela De Berry: entita/persone/isabela-deberry.md
                 - John Morriver: entita/persone/john-morriver.md
-                - Ezekyel Alighard: entita/persone/ezekyel-alighard.md
-                - Augustus Alighard: entita/persone/augustus-alighard.md
+                - Primo Inqusitore: entita/persone/primo-inquisitore.md
+                
+             
           - Divinità:
                 - entita/divinita/index.md
                 - Igrion: entita/divinita/igrion.md
