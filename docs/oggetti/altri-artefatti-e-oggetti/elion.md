@@ -16,4 +16,4 @@ Lì, la manifestazione fisica della mente della mente dell'Antico Druido ci avev
 
 > Idiota. *-Boreas*
 
-> Che invidia! *-NR*
+> Che invidia! P.S. Il termine tecnico è mellino. *-NR*
