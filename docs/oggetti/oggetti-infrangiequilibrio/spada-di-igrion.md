@@ -4,7 +4,7 @@ L'arma del primo cavaliere
 # Spada di Igrion
 
 Artefatto opposto 
-: Pietra Madre
+: [Pietra Madre](../artefatti-dell-equilibrio/pietra-madre.md)
 
 Spada donata da Igrion al fondatore dell'Ordine dei Cavalieri. Non è ben chiaro quando, viene persa o rubata, e, in tempi recenti, utilizzata per intaccare la Pietra Madre: evento che ha dato origine ad una aritmia cardiaca su tutta Rhymil e ha provocato la morte di molte persone su tutto il continente.
 
