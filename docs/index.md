@@ -17,7 +17,9 @@ Un archivio messo insieme dalla Delegazione dell'Ordine dei Paladini presente in
 
 - [Organizzazioni](organizzazioni/index.md): organizzazioni che influenzano Rhymil di cui siamo a conoscenza.
 
-- [Oggetti](oggetti/index.md): oggetti importanti che abbiamo catalogato.
-
+- Oggetti: oggetti importanti che abbiamo catalogato.
+    - [Artefatti dell'Equilibrio](oggetti/artefatti-dell-equilibrio/index.md)
+    - [Oggetti Infrangiequilibrio](oggetti/oggetti-infrangiequilibrio/index.md)
+    - [Altri Artefatti e Oggetti](oggetti/altri-artefatti-e-oggetti/index.md)
 
 > Questo archivio non contiene solo risposte, ma anche molte domande: queste sono le informazioni che siamo riusciti a raccogliere e siamo certi non siano nemmeno lontanamente complete. Saremo ben lieti di accogliere qualsiasi missiva che possa sovvenire alle nostre mancanze, così che questo lavoro non rimanga incompleto a lungo. Con ciò detto, i Paladini *Calighe*, *Rellman* e *Bonaventura* vi augurano buona lettura e sperano di chiarire la maggior parte dei vostri dubbi.
