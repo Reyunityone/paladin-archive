@@ -7,7 +7,7 @@ Sono una serie di oggetti che, per qualche motivo, entrano in dissonanza con gli
 
 Gli Oggetti Infrangiequilibrio sono i seguenti:
 
-- Spada di Igrion, l'arma del primo Cavaliere
+- [Spada di Igrion](spada-di-igrion), l'arma del primo Cavaliere
 - Piuma del Primo Incantatore, il pennino di Aydel
 - Corona del Re Folle, un retaggio delle vecchie monarchie
 - Collana del Re degli Elfi, il gioiello della Sirena
