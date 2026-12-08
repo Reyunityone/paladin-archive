@@ -17,7 +17,7 @@ La Pietra Madre è stato il primo Artefatto dell'Equilibrio a essere intaccato e
 
 L'intaccamento della Pietra Madre, come sopra descritto, ha creato uno squilibrio di energia su tutte le terre emerse, generando disastri naturali e traducendosi negli esseri viventi come un'aritmia cardiaca di portata mondiale. 
 
-> Tutta Rhymil ha sofferto di questo improvviso attacco di cuore e molti, in quel momento, sono passati a miglior vita. La Spedizione non è stata da meno: per grazia della Dea, tra le nostre fila era presente il sommo Alchimista Bianco, maestro della sua arte, che con le sue conoscenze è stato in grado di salvare tutti gli inviati presenti. Senza di lui, ora, buona parte della Spedizione per come la conosciamo oggi non sarebbe qui, io compresa. *-Boreas*
+> Tutta Rhymil ha sofferto di questo improvviso attacco di cuore e molti, in quel momento, sono passati a miglior vita. La Spedizione non è stata da meno: per grazia della Dea, tra le nostre fila era presente il sommo Alchimista Bianco, maestro della sua arte, che con le sue conoscenze è stato in grado di salvare tutti gli inviati presenti. Senza di lui buona parte della Spedizione per come la conosciamo oggi non sarebbe qui, io compresa. *-Boreas*
 
 ## La mente dell'Antico Druido
 
