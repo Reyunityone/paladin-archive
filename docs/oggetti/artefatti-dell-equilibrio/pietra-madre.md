@@ -1,4 +1,4 @@
-L'artefatto più antico
+L'Artefatto più antico
 { .blazon }
 
 # La Pietra Madre
