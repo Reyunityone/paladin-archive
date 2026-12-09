@@ -8,7 +8,18 @@ Al giorno d'oggi, sappiamo che Deimont non fu una vittima casuale e tantomeno in
 
 Sul suo petto, a seguito della sua morte, abbiamo ritrovato la Carta del Re di Cuori, a simboleggiare il mandante dell'omicidio (lo stesso Re dell'[Ombra](../organizzazioni/ombra.md)). Al giorno d'oggi, la carta è in possesso del Tenente Gerard Holdren, suo amico di vecchia data.
 
+## Aspetto
+
+Un cavaliere tutto d'un pezzo, dall'armatura scintillante e dalla dorata divisa del suo Ordine portata in modo impeccabile. I più maliziosi diranno della sua capigliatura stravagante che si trattasse di un parrucchino.
+
+## Carattere
+
+All'apparenza, un uomo retto, bilanciato e giusto. In grado di prendere la scena se necessario e di guidare le masse.
+
+> Nonostante in seguito siano emerse presunte accuse di corruzione legate all'operato del Capitano Deimont, devo ammettere che l'aura di rettitudine e autorità con cui mi si è presentato la prima volta abbia colpito il me appena uscito dall'accademia. Ancora oggi mi capita di prendere spunto dal discorso che ci ha fatto appena prima di morire. Mi era particolaremnete piaciuto quel "Noi siamo Rhymil". *elfico Ottima catchphrase. *-Hermes C.*
+
 ## Il Pugnale dell'Ombra
+
 Il Capitano Alexander Deimont è stato assassinato con un potente pugnale in grado di potenziare gli effetti dei veleni versati sulla lama. Il pugnale, poco dopo l'omicidio, è stato consegnato all'Ordine dei Maghi, in cui poi è passato segretamente di mano in mano a nostra insaputa. I Maghi avevano tutte le intenzioni di spedirlo a Folbon per studiarne la complessa magia. 
 Non sappiamo se il pugnale sia mai arrivato alla sua destinazione ultima: dopo che è passato in mano alla delegazione dell'Ordine dei Maghi, ne abbiamo completamente perso le tracce.
 
