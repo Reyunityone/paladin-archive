@@ -1,7 +1,7 @@
 Reietti senza divinità
 {.blazon}
 
-# I demoni
+# Demoni
 
 I demoni sono creature che vivono nel Regno dei Demoni, ovvero un piano collegato a Rhymil, creato da Kralon, dove ha relegato Vorkot e Xy'vra, due suoi figli che si sono ribellati a Kralon stesso.
 Nel fare ciò, L'infinito li ha privati della propria divinità, tramutandoli in demoni. Dall'unione dei nuovi Re e Regina dei demoni, nascono 5 figli, Ferekor, Sayma, Nurin, Bahalanil e Kalrus. Anche questi ultimi si unirono (tranne Kalrus) per dare vita ai Demoni Maggiori, che a loro volta diedero vita ai Demoni Minori. Suddivisero quindi il regno dei demoni in tre anelli.
