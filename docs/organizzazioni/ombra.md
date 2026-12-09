@@ -4,7 +4,7 @@ Un mazzo di problemi
 # Ombra
 
 Organizzazione segreta che si muove non vista su Rhymil da centinaia di anni. Compie le sue malefatte senza lasciare tracce, se non per delle carte da gioco nere indicanti il rango ed il ruolo del membro dell'associazione che ha commissionato l'atto. L'esistenza dell'Ombra è venuta a galla solamente per un vecchio errore da loro commesso.
-L'Ombra è responsabile dell'omicidio del Capitano Alexander Deimont, di Liv e di diversi attacchi alla spedizione.
+L'Ombra è responsabile dell'omicidio del [Capitano Alexander Deimont](../entita/persone/alexander-deimont.md), di Liv e di diversi attacchi alla spedizione.
 
 ## I semi dell'Ombra
 
@@ -35,8 +35,10 @@ Assieme alla lettera viaggiava un documento ufficiale rilasciato da un certo Car
 
 ### Re di cuori
 
-Carta ritrovata sul cadavere del Capitano Cavaliere Alexander Deimont, dopo che questi è stato assassinato da quello che credevamo essere Leonard Winford, il suo braccio destro. In realtà, Leonard era stato ucciso tempo prima e il suo posto era stato preso da un mutaforma al servizio del Re di Cuori.
-L'arma utilizzata per uccidere il Capitano Deimont era un pugnale magico in grado di potenziare l'effetto dei veleni. Il pugnale è stato perso di mano dal mutaforma ed è rimasto sulla scena del delitto, venendo così recuperato dalla Spedizione. A Dargherna siamo stati più volte attaccati da plotoni dell'Ombra che pretendevano la restituzione dell'arma.
+Carta ritrovata sul cadavere del [Capitano Alexander Deimont](../entita/persone/alexander-deimont.md), dopo che questi è stato assassinato da quello che credevamo essere Leonard Winford, il suo braccio destro. In realtà, Leonard era stato ucciso tempo prima e il suo posto era stato preso da un mutaforma al servizio del Re di Cuori.
+L'arma utilizzata per uccidere il [Capitano Deimont](../entita/persone/alexander-deimont.md) era un pugnale magico in grado di potenziare l'effetto dei veleni. Il pugnale è stato perso di mano dal mutaforma ed è rimasto sulla scena del delitto, venendo così recuperato dalla Spedizione. A Dargherna siamo stati più volte attaccati da plotoni dell'Ombra che pretendevano la restituzione dell'arma.
+
+[Argomento in dettaglio](../entita/persone/alexander-deimont.md)
 
 ## Figure legate all'Ombra
 Una panoramica delle persone legate all'Ombra finora incontrate.
@@ -50,7 +52,9 @@ Nella chiesa erano presenti delle iscrizioni cifrate sulle pareti. Al momento ta
 Durante questi anni di Spedizione, come già scritto, più di qualche volta ci siamo ritrovati a dover affrontare o parlamentare con l'Ombra, onde evitare ripercussioni sui nostri compagni o su di noi direttamente. Più volte l'Ombra ha cercato un'alleanza con noi, offrendoci informazioni, potere o aiuto, ma sempre a seguito delle più svariate minacce fisiche. 
 
 ### Dargherna
-Il 9 e il 10 di Origun abbiamo avuto alcuni dei nostri primi contatti con l'Ombra, a seguito dell'omicidio del Capitano Cavaliere Alexander Deimont: l'Ombra, come sopra citato, voleva reimpossessarsi del pugnale con cui aveva assassinato il Capitano, fino a quel momento in mano a un membro non specificato della Spedizione (di cui identità ancora non abbiamo idea). Dapprima, alcuni membri rappresentativi della stessa ( che, ormai, conosciamo bene, poiché sempre loro scendono tra i ranghi della Spedizione qualora l'Ombra volesse contattarci) hanno cercato di parlamentare, minacciandoci di ripercussioni se non avessimo consegnato il pugnale. Più tardi, la stessa sera, i plotoni dell'Ombra hanno attaccato la Spedizione e, il giorno successivo, hanno rapito alcuni dei membri della stessa, solo per torturarli e poi liberarli.
+Il 9 e il 10 di Origun abbiamo avuto alcuni dei nostri primi contatti con l'Ombra, a seguito dell'omicidio del [Capitano Alexander Deimont](../entita/persone/alexander-deimont.md): l'Ombra, come sopra citato, voleva reimpossessarsi del pugnale con cui aveva assassinato il Capitano, fino a quel momento in mano a un membro non specificato della Spedizione (di cui identità ancora non abbiamo idea). Dapprima, alcuni membri rappresentativi della stessa ( che, ormai, conosciamo bene, poiché sempre loro scendono tra i ranghi della Spedizione qualora l'Ombra volesse contattarci) hanno cercato di parlamentare, minacciandoci di ripercussioni se non avessimo consegnato il pugnale. Più tardi, la stessa sera, i plotoni dell'Ombra hanno attaccato la Spedizione e, il giorno successivo, hanno rapito alcuni dei membri della stessa, solo per torturarli e poi liberarli.
 Il pugnale è da allora sparito, ma non è mai finito (a quanto ne sappiamo) nelle mani dell'Ombra.
+
+[Il pugnale in maggiore dettaglio](../entita/persone/alexander-deimont.md)
 
 > Inutile dire che a seguito della vista della tortura fisica di alcuni dei nostri compagni, nessuno di noi era particolarmente incline a collaborare con l'Ombra. Nonostante le allettanti offerte proposteci, trattare con l'Ombra è come trattare con mostro sopito, pronto ad azzannarti alla prima distrazione. *-Boreas*
