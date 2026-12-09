@@ -54,7 +54,6 @@ nav:
                 - Isabela De Berry: entita/persone/isabela-deberry.md
                 - John Morriver: entita/persone/john-morriver.md
                 - Primo Inqusitore: entita/persone/primo-inquisitore.md
-                
           - Altre entità:
               - entita/altre-entita/index.md
           - Divinità:
@@ -65,6 +64,8 @@ nav:
                 - entita/demoni/index.md
                 - Arklas: entita/demoni/arklas.md
                 - Il Divoratore: entita/demoni/il-divoratore.md
+          - Altre entità:
+                - entita/altre-entita/index.md
     - Organizzazioni:
           - organizzazioni/index.md
           - Ombra: organizzazioni/ombra.md
