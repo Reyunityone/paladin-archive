@@ -4,7 +4,7 @@ Signore del tempo e della morte
 
 Divinità dimenticata, fratello di Aurun e Ewylion e protettore dei domini del tempo e della morte. 
 Asket dimora a Cairn Nimehil, palazzo spettrale situato nel piano infernale di Rhymil, le quali truppe, attualmente, sono occupate in una guerra contro i demoni lì relegati.
-Un paio di volte, ha visitato la Spedizione di persone e, grazie a un suo avatar, il Cappellano Towermoon, Nefah Nersora e Mallacht Barbabianc (detto Chiodo) sono riusciti a imprimere il concetto di morte sul demone Divoratore e ucciderlo una volta per tutte (senza rispedirlo nel mondo dei demoni, ma cancellandolo dall'esistenza). 
+Un paio di volte, ha visitato la Spedizione di persona e, grazie a un suo avatar, il Cappellano Towermoon, Nefah Nersora e Mallacht Barbabianca (detto Chiodo) sono riusciti a imprimere il concetto di morte sul demone Divoratore e ucciderlo una volta per tutte (senza rispedirlo nel mondo dei demoni, ma cancellandolo dall'esistenza). 
 Più volte, a visitare la Spedizione è stato il Duca Umbrah, suo secondo in comando, primo generale e messaggero. 
 
 ## Aspetto
