@@ -1,7 +1,7 @@
 Ciò che può intaccare il divino
 { .blazon }
 
-# Oggetti rompiequilibrio
+# Oggetti rompi Equilibrio
 
 Sono una serie di oggetti che, per qualche motivo, entrano in dissonanza con gli [Artefatti dell'Equilibrio](../artefatti-dell-equilibrio/index.md) e possono essere perciò usati per intaccarli e distruggerli.
 
