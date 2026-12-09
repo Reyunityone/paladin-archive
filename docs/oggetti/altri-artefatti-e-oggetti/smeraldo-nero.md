@@ -2,7 +2,7 @@ Il Vascello Maledetto
 { .blazon }
 
 # Lo Smeraldo Nero 
-Vascello dalla carena nera capitanato, fino a poco tempo prima della sua dipartita, dal [Capitano Maggiore Isabela De Berry](../../entita/persone/isabela-deberry.md). Attualmente nascosto in un luogo segreto, di cui sono a conoscenza l'attuale Re dei Pirati Taritas, il Primo Paladino Teodor Kilkan e la Cacciatrice di Demoni Sereya conoscono l'ubicazione; lo Smeraldo Nero pare essere indistruttubile, come dimostrato dai vari tentativi di Re Taritas di affondarla o bruciarla (di cui ognuno si è rivelato un buco nell'acqua).
+Vascello dalla carena nera capitanato, fino a poco tempo prima della sua dipartita, dal [Capitano Maggiore Isabela De Berry](../../entita/persone/isabela-deberry.md). Attualmente nascosto in un luogo segreto, di cui sono a conoscenza l'attuale Re dei Pirati Taritas, il Primo Paladino Teodor Kilkan e la Cacciatrice di Demoni Sereya; lo Smeraldo Nero pare essere indistruttubile, come dimostrato dai vari tentativi di Re Taritas di affondarla o bruciarla (di cui ognuno si è rivelato un buco nell'acqua).
 
 La nave, prima che al [Capitano Isabela](../../entita/persone/isabela-deberry.md), è appartenuta al [Demone Maggiore Arklas](../../entita/demoni/arklas.md): lo stesso vascello, in verità, si tratta di un'estensione del potere di [Arklas](../../entita/demoni/arklas.md) stesso, che, attualmente, sta facendo di tutto per impossessarsene di nuovo. 
 Lo Smeraldo è stata originariamente sottratta al [Demone](../../entita/demoni/arklas.md) dalla [Capitana](../../entita/persone/isabela-deberry.md) al momento della sua sparizione da questo piano di esistenza. 
