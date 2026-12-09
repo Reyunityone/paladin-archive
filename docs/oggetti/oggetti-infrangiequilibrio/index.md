@@ -5,7 +5,7 @@ Ciò che può intaccare il divino
 
 Sono una serie di oggetti che, per qualche motivo, entrano in dissonanza con gli [Artefatti dell'Equilibrio](../artefatti-dell-equilibrio/index.md) e possono essere perciò usati per intaccarli e distruggerli.
 
-Gli Oggetti rompiequilibrio sono i seguenti:
+Gli Oggetti rompi equilibrio sono i seguenti:
 
 - [Spada di Igrion](spada-di-igrion), l'arma del primo Cavaliere
 - Piuma del Primo Incantatore, il pennino di Aydel
