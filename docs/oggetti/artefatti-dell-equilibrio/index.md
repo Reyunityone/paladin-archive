@@ -1,4 +1,4 @@
-I Pilastri della Creazione
+I pilastri della creazione
 { .blazon }
 # Artefatti dell'Equilibrio 
 
