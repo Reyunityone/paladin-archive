@@ -1,7 +1,7 @@
 Un mazzo di problemi
 { .blazon }
 
-# L'Ombra
+# Ombra
 
 Organizzazione segreta che si muove non vista su Rhymil da centinaia di anni. Compie le sue malefatte senza lasciare tracce, se non per delle carte da gioco nere indicanti il rango ed il ruolo del membro dell'associazione che ha commissionato l'atto. L'esistenza dell'Ombra è venuta a galla solamente per un vecchio errore da loro commesso.
 L'Ombra è responsabile dell'omicidio del Capitano Alexander Deimont, di Liv e di diversi attacchi alla spedizione.
