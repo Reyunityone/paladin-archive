@@ -3,12 +3,12 @@ L'Artefatto più antico
 
 # La Pietra Madre
 
-*Artefatto opposto*
-: [Spada di Igrion](../oggetti-infrangiequilibrio/spada-di-igrion.md)
-
 La Pietra Madre, assieme all'Edemane, è l'artefatto dell'Equilibrio più antico: essa governa tutto ciò che è legato alla terraferma e alla natura, assicurandosi del benessere della stessa attraverso le vibrazioni ricevute dalle miriadi di pietre figlie disseminate su Rhymil. Non siamo a conoscenza della posizione di nessuna delle Pietre Figlie (poiché nessuna di esse è segnata sulle mappe), ma siamo a conoscenza del luogo di riposo della Pietra Madre: sotto la protezione del suo attuale custode, l'Antico Druido, la Pietra Madre giace sul fondo del Lago del Vecchio Pescatore Pazzo, di cui ubicazione, però, non siamo certi. 
 
-Le Pietre Figlie, prima della sua recente distruzione, erano state prese di mira e divorate dal demone chiamato [Divoratore](../../entita/demoni/il-divoratore.md), in cerca di accrescere il proprio potere tramite l'ingurgitazione di oggetti magici. 
+Le Pietre Figlie, prima della sua recente distruzione, erano state prese di mira e divorate dal demone chiamato [Divoratore](../../entita/demoni/il-divoratore.md), in cerca di accrescere il proprio potere tramite l'ingurgitazione di oggetti magici.
+
+Artefatto opposto
+: [Spada di Igrion](../oggetti-infrangiequilibrio/spada-di-igrion.md)
 
 ## L'intaccamento
 
