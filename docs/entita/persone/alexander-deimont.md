@@ -16,7 +16,7 @@ Un cavaliere tutto d'un pezzo, dall'armatura scintillante e dalla dorata divisa 
 
 All'apparenza, un uomo retto, bilanciato e giusto. In grado di prendere la scena se necessario e di guidare le masse.
 
-> Nonostante in seguito siano emerse presunte accuse di corruzione legate all'operato del Capitano Deimont, devo ammettere che l'aura di rettitudine e autorità con cui mi si è presentato la prima volta abbia colpito il me appena uscito dall'accademia. Ancora oggi mi capita di prendere spunto dal discorso che ci ha fatto appena prima di morire. Mi era particolaremnete piaciuto quel "Noi siamo Rhymil". *elfico Ottima catchphrase. *-Hermes C.*
+> Nonostante in seguito siano emerse presunte accuse di corruzione legate all'operato del Capitano Deimont, devo ammettere che l'aura di rettitudine e autorità con cui ci si è presentato la prima volta che l'abbiamo visto abbia colpito il me appena uscito dall'accademia. Ancora oggi mi capita di prendere spunto dal discorso che ci ha fatto appena prima di morire. Mi è particolaremnete piaciuto quel "Noi siamo Rhymil". *in elfico: Ottima catchphrase. *-Hermes C.*
 
 ## Il Pugnale dell'Ombra
 
