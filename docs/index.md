@@ -19,8 +19,8 @@ Un archivio messo insieme dalla Delegazione dell'Ordine dei Paladini presente in
 
 - Oggetti: oggetti importanti che abbiamo catalogato.
     - [Artefatti dell'Equilibrio](oggetti/artefatti-dell-equilibrio/index.md)
-    - [Oggetti Infrangiequilibrio](oggetti/oggetti-infrangiequilibrio/index.md)
-    - [Altri Artefatti e Oggetti](oggetti/altri-artefatti-e-oggetti/index.md)
+    - [Oggetti rompi Equilibrio](oggetti/oggetti-infrangiequilibrio/index.md)
+    - [Altri artefatti e oggetti](oggetti/altri-artefatti-e-oggetti/index.md)
 
   ---
 
