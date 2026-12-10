@@ -38,7 +38,7 @@ Assieme alla lettera viaggiava un documento ufficiale rilasciato da un certo Car
 Carta ritrovata sul cadavere del [Capitano Alexander Deimont](../entita/persone/alexander-deimont.md), dopo che questi è stato assassinato da quello che credevamo essere Leonard Winford, il suo braccio destro. In realtà, Leonard era stato ucciso tempo prima e il suo posto era stato preso da un mutaforma al servizio del Re di Cuori.
 L'arma utilizzata per uccidere il [Capitano Deimont](../entita/persone/alexander-deimont.md) era un pugnale magico in grado di potenziare l'effetto dei veleni. Il pugnale è stato perso di mano dal mutaforma ed è rimasto sulla scena del delitto, venendo così recuperato dalla Spedizione. A Dargherna siamo stati più volte attaccati da plotoni dell'Ombra che pretendevano la restituzione dell'arma.
 
-[Argomento in dettaglio](../entita/persone/alexander-deimont.md)
+[L’omicidio di Deimont in dettaglio](../entita/persone/alexander-deimont.md)
 
 ## Figure legate all'Ombra
 Una panoramica delle persone legate all'Ombra finora incontrate.
@@ -55,6 +55,6 @@ Durante questi anni di Spedizione, come già scritto, più di qualche volta ci s
 Il 9 e il 10 di Origun abbiamo avuto alcuni dei nostri primi contatti con l'Ombra, a seguito dell'omicidio del [Capitano Alexander Deimont](../entita/persone/alexander-deimont.md): l'Ombra, come sopra citato, voleva reimpossessarsi del pugnale con cui aveva assassinato il Capitano, fino a quel momento in mano a un membro non specificato della Spedizione (di cui identità ancora non abbiamo idea). Dapprima, alcuni membri rappresentativi della stessa ( che, ormai, conosciamo bene, poiché sempre loro scendono tra i ranghi della Spedizione qualora l'Ombra volesse contattarci) hanno cercato di parlamentare, minacciandoci di ripercussioni se non avessimo consegnato il pugnale. Più tardi, la stessa sera, i plotoni dell'Ombra hanno attaccato la Spedizione e, il giorno successivo, hanno rapito alcuni dei membri della stessa, solo per torturarli e poi liberarli.
 Il pugnale è da allora sparito, ma non è mai finito (a quanto ne sappiamo) nelle mani dell'Ombra.
 
-[Il pugnale in maggiore dettaglio](../entita/persone/alexander-deimont.md)
+[Il pugnale in dettaglio](../entita/persone/alexander-deimont.md)
 
 > Inutile dire che a seguito della vista della tortura fisica di alcuni dei nostri compagni, nessuno di noi era particolarmente incline a collaborare con l'Ombra. Nonostante le allettanti offerte proposteci, trattare con l'Ombra è come trattare con mostro sopito, pronto ad azzannarti alla prima distrazione. *-Boreas*
