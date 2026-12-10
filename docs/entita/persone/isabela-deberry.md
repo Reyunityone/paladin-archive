@@ -1,4 +1,4 @@
-Capitano maggiore, La Sirena
+Capitano maggiore, La Sirena, L’immortale
 { .blazon }
 
 # Isabela De Berry
