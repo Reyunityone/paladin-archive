@@ -19,9 +19,9 @@ Terminata la rivolta di Tritas, Isabela avrà un breve ma intenso confronto con 
 
 > Per queste virgolette Taritas potrebbe mettermi alla Ruota… o il Primo Paladino ai ceppi. *-Hermes C.*
 
-Isabela si imbarcherà a sua insaputa sullo Smeraldo Nero, quando questo era ancora capitanato dal demone [Arklas](../demoni/arklas.md). Dopo un viaggio ai limiti della realtà, dove la capitana otterrà diverse informazioni in merito al demone, ella riuscirà a scappare alle grinfie della bestia. Ma solamente grazie al sacrificio della sua prima ufficiale e cara amica, che si sacrificherà sposando [Arklas](../demoni/arklas.md).
+Isabela si imbarcherà a sua insaputa sullo [Smeraldo Nero](../../oggetti/altri-artefatti-e-oggetti/smeraldo-nero.md), quando questo era ancora capitanato dal demone [Arklas](../demoni/arklas.md). Dopo un viaggio ai limiti della realtà, dove la capitana otterrà diverse informazioni in merito al demone, ella riuscirà a scappare alle grinfie della bestia. Ma solamente grazie al sacrificio della sua prima ufficiale e cara amica, che si sacrificherà sposando [Arklas](../demoni/arklas.md).
 
-[Il viaggio sullo Smeraldo in dettaglio](../../oggetti/altri-artefatti-e-oggetti/smeraldo-nero)
+[Il viaggio sullo Smeraldo in dettaglio](../../oggetti/altri-artefatti-e-oggetti/smeraldo-nero.md)
 
 ### La morte
 
@@ -31,7 +31,7 @@ Dopo aver offerto a Isabela di diventare la sua prima ufficiale, al rifiuto di q
 ## Lo Smeraldo Nero
 
 Ex nave di [Arklas](../demoni/arklas.md). Viene ereditata da Isabela dopo che il demone viene sconfitto per la prima volta.
-Isabela utilizzerà per anni lo Smeraldo Nero come sua nave ammiraglia, finché in essa non incomincerà a manifestarsi nuovamente la magia di [Arklas](../demoni/arklas.md). Isabela cercherà di distruggere lo Smeraldo Nero quando il ritorno di [Arklas](../demoni/arklas.md) si farà imminente, ma senza successo.
+Isabela utilizzerà per anni lo [Smeraldo Nero](../../oggetti/altri-artefatti-e-oggetti/smeraldo-nero.md) come sua nave ammiraglia, finché in essa non incomincerà a manifestarsi nuovamente la magia di [Arklas](../demoni/arklas.md). Isabela cercherà di distruggere lo [Smeraldo Nero](../../oggetti/altri-artefatti-e-oggetti/smeraldo-nero.md) quando il ritorno di [Arklas](../demoni/arklas.md) si farà imminente, ma senza successo.
 
 ## La Collana del Re degli elfi
 
