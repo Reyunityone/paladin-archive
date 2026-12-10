@@ -21,6 +21,8 @@ Terminata la rivolta di Tritas, Isabela avrà un breve ma intenso confronto con 
 
 Isabela si imbarcherà a sua insaputa sullo Smeraldo Nero, quando questo era ancora capitanato dal demone [Arklas](../demoni/arklas.md). Dopo un viaggio ai limiti della realtà, dove la capitana otterrà diverse informazioni in merito al demone, ella riuscirà a scappare alle grinfie della bestia. Ma solamente grazie al sacrificio della sua prima ufficiale e cara amica, che si sacrificherà sposando [Arklas](../demoni/arklas.md).
 
+[Il viaggio sullo Smeraldo in dettaglio](../../oggetti/altri-artefatti-e-oggetti/smeraldo-nero)
+
 ### La morte
 
 Il 07-Esiliéon-500 d.C., dopo che il [demone](../demoni/index.md) minore Sir Argumos riuscirà a recuperare l'ultimo dei frammenti corallini nei quali era rinchiusa la coscienza di [Arklas](../demoni/arklas.md), quest'ultimo verrà evocato sul piano materiale.
