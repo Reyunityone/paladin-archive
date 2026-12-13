@@ -6,6 +6,8 @@ Antica entità posta a guardia della Pietra Madre, uno dei due [Artefatti dell'E
 
 Vi ci siamo ritrovati poco meno di un anno fa nel tentativo (poi fruttuoso) di risanare la [Pietra Madre](../oggetti/artefatti-dell-equilibrio/pietra-madre.md) intaccata durante il primissimo ritrovo della Spedizione dalla [Spada di Igrion](../oggetti/oggetti-infrangiequilirbio/spada-di-igrion.md).
 
+> L'Antico Druido ha una moglie e un figlio, entrambi druidi: il secondo, qualche volta, è sceso a trovare la Spedizione e sta, da quel che so, istruendo alcuni membri di essa alle vie del druidismo *-Boreas*
+
 ### Aspetto 
 L'Antico Druido, nella sua forma più completa, si presenta come un anziano signore vestito di foglie, dalla lunga barba e i capelli grigi e appoggiato su un grosso bastone. 
 Altrimenti, in forme meno "stabili" o più frammentate, si presenta come un giovane dalla lunga tunica. 
