@@ -19,4 +19,4 @@ Nella sua forma più "giovane", invece, è pacato e ragionevole, comprensivo e d
 > Nonostante l'Antico Druido sia immortale, dimostra a pieno i segni della sua veneranda età: capelli grigi, cipiglio severo e una decisa malsopportazione generale per i giovani. *-Boreas*
 
 
-*Per ulteriori informazioni sulle vicende svoltesi nella mente dell'Antico Druido per la salvezza della [Pietra Madre](../oggetti/artefatti-dell-equilibrio/pietra-madre.md), consultare la pagina dedicata alla [Pietra Madre](../oggetti/artefatti-dell-equilibrio/pietra-madre.md)*
+*Per ulteriori informazioni sulle vicende svoltesi nella mente dell'Antico Druido per la salvezza della [Pietra Madre](../oggetti/artefatti-dell-equilibrio/pietra-madre.md), consultare la pagina dedicata alla [Pietra Madre](../oggetti/artefatti-dell-equilibrio/pietra-madre.md)*.
