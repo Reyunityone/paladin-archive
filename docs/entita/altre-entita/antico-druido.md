@@ -14,7 +14,7 @@ Altrimenti, in forme meno "stabili" o più frammentate, si presenta come un giov
 
 ### Personalità
 Nella sua forma più completa, l'Antico Druido pare serioso, scorbutico e dallo scarso senso dell'umorismo, ma dalla memoria non particolarmente spiccata. 
-Nella sua forma più "giovane", invece, è pacato e ragionevole, comprensivo e disposto all'ascolto (seppur noi l'avessimo incontrato in stato a dir poco confusionale)
+Nella sua forma più "giovane", invece, è pacato e ragionevole, comprensivo e disposto all'ascolto (seppur noi l'avessimo incontrato in stato a dir poco confusionale).
 
 > Nonostante l'Antico Druido sia immortale, dimostra a pieno i segni della sua veneranda età: capelli grigi, cipiglio severo e una decisa malsopportazione generale per i giovani. *-Boreas*
 
