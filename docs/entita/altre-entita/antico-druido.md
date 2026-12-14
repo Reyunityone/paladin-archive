@@ -2,9 +2,9 @@ Guardiano della Pietra Madre
 { .blazon }
 
 # Antico Druido
-Antica entità posta a guardia della Pietra Madre, uno dei due [Artefatti dell'Equilibrio](../oggetti/artefatti-dell-equilibrio/index.md) più antichi, e fratello della guardiana del Trono degli Abissi, Hara. L'Antico Druido vive sul fondo del Lago del Vecchio Pescatore Pazzo da centinaia di anni, proteggendo la [Pietra Madre](../oggetti/artefatti-dell-equilibrio/pietra-madre.md) all'interno di uno spazio fisico che non è altro che un'estensione della sua mente. 
+Antica entità posta a guardia della Pietra Madre, uno dei due [Artefatti dell'Equilibrio](../../oggetti/artefatti-dell-equilibrio/index.md) più antichi, e fratello della guardiana del Trono degli Abissi, Hara. L'Antico Druido vive sul fondo del Lago del Vecchio Pescatore Pazzo da centinaia di anni, proteggendo la [Pietra Madre](../oggetti/artefatti-dell-equilibrio/pietra-madre.md) all'interno di uno spazio fisico che non è altro che un'estensione della sua mente. 
 
-Vi ci siamo ritrovati poco meno di un anno fa nel tentativo (poi fruttuoso) di risanare la [Pietra Madre](../oggetti/artefatti-dell-equilibrio/pietra-madre.md) intaccata durante il primissimo ritrovo della Spedizione dalla [Spada di Igrion](../oggetti/oggetti-infrangiequilirbio/spada-di-igrion.md).
+Vi ci siamo ritrovati poco meno di un anno fa nel tentativo (poi fruttuoso) di risanare la [Pietra Madre](../../oggetti/artefatti-dell-equilibrio/pietra-madre.md) intaccata durante il primissimo ritrovo della Spedizione dalla [Spada di Igrion](../../oggetti/oggetti-infrangiequilirbio/spada-di-igrion.md).
 
 > L'Antico Druido ha una moglie e un figlio, entrambi druidi: il secondo, qualche volta, è sceso a trovare la Spedizione e sta, da quel che so, istruendo alcuni membri di essa alle vie del druidismo. *-Boreas*
 
@@ -19,4 +19,4 @@ Nella sua forma più "giovane", invece, è pacato e ragionevole, comprensivo e d
 > Nonostante l'Antico Druido sia immortale, dimostra a pieno i segni della sua veneranda età: capelli grigi, cipiglio severo e una decisa malsopportazione generale per i giovani. *-Boreas*
 
 
-*Per ulteriori informazioni sulle vicende svoltesi nella mente dell'Antico Druido per la salvezza della [Pietra Madre](../oggetti/artefatti-dell-equilibrio/pietra-madre.md), consultare la pagina dedicata alla [Pietra Madre](../oggetti/artefatti-dell-equilibrio/pietra-madre.md)*.
+*Per ulteriori informazioni sulle vicende svoltesi nella mente dell'Antico Druido per la salvezza della [Pietra Madre](../../oggetti/artefatti-dell-equilibrio/pietra-madre.md), consultare la pagina dedicata alla [Pietra Madre](../../oggetti/artefatti-dell-equilibrio/pietra-madre.md)*.
