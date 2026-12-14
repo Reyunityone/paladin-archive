@@ -1,4 +1,4 @@
-Capitano Cavaliere, La prima testa a saltare
+Capitano dell'Ordine dei Cavalieri
 { .blazon }
 
 # Alexander Deimont
