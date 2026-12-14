@@ -29,7 +29,9 @@ scopo, abusarne è un sintomo di debolezza!
 Un Paladino è un rappresentante del suo Sacro Ordine, pertanto deve comportarsi in modo adeguato.
 Ciò non significa reprimere le proprie esigenze e/o dubbi.
 
-Inoltre, ogni Paladino, dopo il primo anno comune di studio presso l'Accademia di Dargherna, sceglie una "specializzazione", chiamata Via. Le Vie sono 3:
+Inoltre, ogni Paladino, dopo il primo anno comune di studio presso l'Accademia di Dargherna, sceglie una "specializzazione", chiamata Via. 
+Le Vie sono 3:
+
 - Via degli Ospedalieri
 - Via della Sacra Luce
 - Via della Purificazione
