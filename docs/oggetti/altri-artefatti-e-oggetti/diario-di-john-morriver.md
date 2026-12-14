@@ -1,0 +1,25 @@
+Il seme della distruzione
+{ .blazon }
+
+# Diario di John Morriver
+Il diario di [John Morriver](../../entita/persone/john-morriver.md) è il diario personale del famigerato ex-re dei pirati [John Morriver](../../entita/persone/john-morriver.md), per l'appunto. Per la prima volta arrivato nelle nostre mani il 9 di Origun 498 d.C. a Dargherna, decifrato dal pirata della Nuova Fratellanza dei Pirati Barbabrace e letto dall'allora Cavaliere Paladino Boreas Bonaventura e dall'attualmente defunta [Capitana Isabela Deberry](../../entita/persone/isabela-deberry.md), il diario dovrebbe riportare la locazione esatta degli Artefatti dell'Equilibrio e dei loro oggetti opposti: quello che ci è pervenuto, purtroppo, conteneva solo una marea di insulti rivolti all'attuale Re della Nuova Fratellanza dei Pirati Taritas, mentre le altre pagine erano completamente sbavate e illeggibili. 
+Pare che una copia del Diario si aggiri per Rhymil: nonostante la trascrizione a noi arrivata (e creduta unica) sia attualmente nelle mani di Re Taritas, che la protegge in un luogo segreto, pare che un altro Diario di John Morriver sia finito nelle mani della Piovra.
+
+## Primo ritrovamento
+Il Diario, per la prima volta, pare essere stato recuperato da un gruppo capitanato da Anamaria Kilkan e Melkor (assieme ad altri due membri, di seguito descritti), figli, rispettivamente, del [Primo Paladino](../../entita/persone/teodor-kilkan.md) e del [Capitano Maggiore Isabela Deberry](../../entita/persone/isabela-deberry.md) e del Secondo Paladino Gilidian Ahyrtor e di un'inquisitrice di cui purtroppo non sappiamo nulla. I due, in fuga dall'orfanotrofio che fino a quel momento li aveva ospitati, si erano imbarcati col resto del proprio gruppo sulla nave del capitano Ikim Ham, unico in grado di portarli all'Isola del Re Folle, dove pareva essere custodito il Diario.
+
+> L'Isola del Re Folle è un luogo nascosto dalle nebbie, irraggiungibile per chi già non sa la strada. La Spedizione vi ha fatto visita circa un anno fa, facendo la conoscenza del suo amabile regnante e della sua frigida moglie: siamo stati coinvolti in una serie di "divertimenti" di corte senza capo né coda, tra gelide rappresentazioni teatrali e goffi balli, imbarazzanti spettacoli per accattivarci le grazie di Fredericus. *-Boreas*
+
+I quattro, sbarcati sull'Isola del Re Folle, paiono aver fatto la conoscenza di Buco, uomo privo di senno e in possesso del Diario di [Jhon Morriver](../../entita/persone/john-morriver.md), di cui da non molto abbiamo ritrovato a sua volta il diario. Lì, accolgono Buco tra le proprie fila e ripartono alla volta di Navimbur, per poi salire su di un carro e proseguire il proprio viaggio fino a poco prima di Hellun. 
+A Hellun, i cinque paiono essere stati attaccati da dei banditi (presumibilimente membri della Piovra) e uccisi. L'unico a salvarsi è, a quanto ci risulta, stato Buco, più tardi incontrato di nuovo da Me'Ber dell'Ordine Clericale e Rey della Nuova Fratellanza dei Pirati sulla stessa isola e nello stesso buco in cui era stato ritrovato la prima volta. 
+
+Ad accompagnare (fino alla morte) Anamaria e Melkor erano stati un inviato dell'Ordine Clericale e Ma'Zan, un felinide facente parte dello stato del Popolo Libero, trovatosi nel posto sbagliato al momento sbagliato. 
+
+## Secondo ritrovamento 
+Solo più tardi, le già citate Me'Ber Roccialuce dell'Ordine Clericale e Rey della Nuova Fratellanza dei Pirati ripercorreranno i passi dei quattro prima di loro per cercare a loro volta il Diario di John Morriver. A loro volta, si imbarcheranno col Capitano Ikim Ham e a loro volta incontreranno Buco, da cui riusciranno ad ottenere il Diario.
+
+A quel punto, le due si faranno faticosamente strada verso Dargherna, per consegnare le informazioni ottenute al [Primo Paladino](../../entita/persone/teodor-kilkan.md) e incontrare la Spedizione. 
+Il Diario, come già scritto in precedenza, finirà quindi nelle mani di Barbabrace della Spedizione, passando per quelle della [Capitana Isabela](../../entita/persone/isabela-deberry.md), lì per sincerarsi delle informazioni ottenute sulla figlia e dello stato degli Artefatti dell'Equilibrio Ewyn e Fedon.
+
+### La Piovra
+Ad avere interesse nel Diario di [John Morriver](../../entita/persone/john-morriver.md), a quanto abbiamo intuito pare essere la Piovra: credevamo fosse essa la causa di molti delle disgrazie avvenute su Rhymil nei tempi recenti, organo multiforme e facente capo a [John Morriver](../../entita/persone/john-morriver.md) stesso, ma, a quanto ci risulta, [John Morriver](../../entita/persone/john-morriver.md) pare non avere assolutamente alcun interesse nell'ottenere per sé (o per chissà quali scopi) gli [Oggetti Infrangiequilibrio](../oggetti/oggetti-infrangiequilibrio/index.md); tanto che, quando gli è stata consegnata la stessa Corona del Re Folle, uno dei suddetti [Oggetti](../oggetti/oggetti-infrangiequilibrio/index.md), egli l'ha gettata via, dichiarando che se avessimo voluto avremo potuto tenerla e che a lui non interessava poi granché.
