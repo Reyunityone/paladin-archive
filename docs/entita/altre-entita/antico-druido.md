@@ -2,7 +2,7 @@ Custode delle Terre Emerse
 { .blazon }
 
 # Antico Druido
-Antica entità posta a guardia della Pietra Madre, uno dei due [Artefatti dell'Equilibrio](../../oggetti/artefatti-dell-equilibrio/index.md) più antichi, e fratello della guardiana del Trono degli Abissi, [Hara](entita/altre-entita/hara.md). L'Antico Druido vive sul fondo del Lago del Vecchio Pescatore Pazzo da (presumibilmente) quattromila anni, proteggendo la [Pietra Madre](../oggetti/artefatti-dell-equilibrio/pietra-madre.md) all'interno di uno spazio fisico che non è altro che un'estensione della sua mente. 
+Antica entità posta a guardia della Pietra Madre, uno dei due [Artefatti dell'Equilibrio](../../oggetti/artefatti-dell-equilibrio/index.md) più antichi, e fratello della guardiana del Trono degli Abissi, [Hara](altre-entita/hara.md). L'Antico Druido vive sul fondo del Lago del Vecchio Pescatore Pazzo da (presumibilmente) quattromila anni, proteggendo la [Pietra Madre](../oggetti/artefatti-dell-equilibrio/pietra-madre.md) all'interno di uno spazio fisico che non è altro che un'estensione della sua mente. 
 
 Vi ci siamo ritrovati poco meno di un anno fa nel tentativo (poi fruttuoso) di risanare la [Pietra Madre](../../oggetti/artefatti-dell-equilibrio/pietra-madre.md) intaccata durante il primissimo ritrovo della Spedizione dalla [Spada di Igrion](../../oggetti/oggetti-infrangiequilirbio/spada-di-igrion.md).
 
