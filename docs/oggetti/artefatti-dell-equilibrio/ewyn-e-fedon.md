@@ -8,7 +8,7 @@ Ewyn e Fedon possono essere maneggiati solo e unicamente da [Teodor Kilkan](../.
 
 > Nonostante siano [Artefatti dell'Equilibrio](index.md), Ewyn e Fedon non hanno lame splendenti e legni sfarzosi: rassomigliano di più le armi che vengono messe in mano alle reclute in addestramento che potenti Artefatti divini. *-Boreas*
 
-*Artefatto opposto* :
+*Artefatto opposto*:
 Collana della Sirena
 
 ## L'intaccamento
