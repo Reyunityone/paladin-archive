@@ -7,7 +7,7 @@ Ewyn e Fedon sono gli [Artefatti dell'Equilibrio](index.md) più "giovani": sono
 Ewyn e Fedon possono essere maneggiati solo e unicamente da [Teodor Kilkan](../../entita/persone/teodor-kilkan.md) in persona, Gilidian Ahyrtor, il Secondo Paladino, e una terza persona segreta, il cui nome è custodito in uno scrigno mai aperto. Il suddetto nome è noto solo e unicamente alla Dea stessa e si dice che, nel momento della necessità, Ewyn e Fedon appariranno alla persona designata. 
 
 > Nonostante siano [Artefatti dell'Equilibrio](index.md), Ewyn e Fedon non hanno lame splendenti e legni sfarzosi: rassomigliano di più le armi che vengono messe in mano alle reclute in addestramento che potenti Artefatti divini. *-Boreas*
-> 
+
 *Artefatto opposto* :
 Collana della Sirena
 
