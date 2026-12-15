@@ -4,7 +4,7 @@ Il crocevia delle anime
 # Trono degli Abissi
 Se la [Pietra Madre](pietra-madre.md) governa e salvaguarda la terraferma, il Trono degli Abissi protegge e regola tutto ciò che riguarda i mari. Il Trono è protetto da [Hara](../../entita/altre-entita/hara.md), sorella dell'[Antico Druido](../../entita/altre-entita/antico-druido.md) e funge da crocevia dove tutte le anime degli esseri viventi sono costrette a transitare per passare a miglior vita. In quel frangente, prima del passaggio, [Hara](../../entita/altre-entita/hara) purifica e dona la pace alle anime in viaggio. 
 
-*Artefatto opposto* :
+*Artefatto opposto*:
 Corona del Re Folle
 
 ## Sparizione del Trono
