@@ -9,7 +9,7 @@ Gli Artefatti dell'Equilibrio sono i seguenti:
 - [La Pietra Madre](pietra-madre.md), l'Artefatto più antico
 - Ewyn e Fedon, la Sacra Spada e il Sacro Scudo
 - L'Edemane, il Custode dei Segreti della Prima Arte
-- Il Trono degli Abissi, il Cancello dell'Oltretomba
+- [Il Trono degli Abissi, il Crocevia delle Anime](trono-degli-abissi.md)
 
 ## Tempi recenti
 Già dalla prima creazione della Spedizione, ci siamo trovati alle prese con l'intaccamento degli Artefatti dell'Equilibrio: l'aritmia cardiaca che ci ha quasi uccisi al villaggio di Feyren ( e che si è portata via molte vite su tutta Rhymil) è il risultato del danneggiamento della stessa Pietra Madre, tramite l'utilizzo della Spada di Igrion, artefatto suo opposto. Da lì a poco abbiamo dovuto fronteggiare anche l'intaccamento di Ewyn e Fedon e la destabilizzazione momentanea del Trono degli Abissi.
