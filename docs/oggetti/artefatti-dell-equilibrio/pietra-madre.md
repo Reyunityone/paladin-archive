@@ -34,4 +34,4 @@ Dopo lunghe ponderazioni, abbiamo deciso di assecondare la Dea, a corto di altre
 
 La Pietra Madre è, quindi, stata risanata. 
 
-> Non fosse stato per i ricordi sconclusionati dell'Antico Druido, non saremo stati in grado di distruggere efficacemente il demone [Divoratore](../entita/demoni/il-divoratore.md) solo poco tempo fa e non solo: per qualche bislacca ironia, il suo malessere ha permesso a noi di affrontare con più sicurezza eventi che altrimenti non saremo nemmeno riusciti a comprendere. *-Boreas*
+> Non fosse stato per i ricordi sconclusionati dell'[Antico Druido](../../entita/altre-entita/antico-druido.md), non saremo stati in grado di distruggere efficacemente il demone [Divoratore](../entita/demoni/il-divoratore.md) solo poco tempo fa e non solo: per qualche bislacca ironia, il suo malessere ha permesso a noi di affrontare con più sicurezza eventi che altrimenti non saremo nemmeno riusciti a comprendere. *-Boreas*
