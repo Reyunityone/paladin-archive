@@ -7,7 +7,7 @@ Demone maggiore recentemente tornato su Rhymil dopo esserne stato bandito da Re 
 Ha recentemente ucciso sia il suo tirapiedi principale, il demone minore Sir Argumos, che la [Capitana Maggiore Isabela](../../entita/persone/isabela-deberry.md), con cui pareva avere qualche genere di vecchio conto in sospeso.
 In questo momento non sappiamo dove si trovi, ma pare alla ricerca dello [Smeraldo Nero](../../oggetti/altri-oggetti-e-artefatti/smeraldo-nero.md), suo originario vascello, poi passato in mano alla  [Capitana Maggiore](../../persone/isabela-deberry.md) al momento della sua scomparsa da questo piano materiale 
 
-_[Per maaggiori informazioni sullo Smeraldo Nero e le vicende ad esso legate, consultare la pagina ed esso dedicata](../../oggetti/altri-oggetti-e-artefatti/smeraldo-nero.md)._
+[Per maggiori informazioni sullo Smeraldo Nero e le vicende ad esso legate, consultare la pagina ed esso dedicata](../../oggetti/altri-oggetti-e-artefatti/smeraldo-nero.md).
 
 ## Aspetto
 Arklas si presenta come un umanoide dalla pelle incredibilmente pallida e i lunghi capelli neri, vestito di scuro. A prima vista non parrebbe un demone, se non per l'incarnato incredibilmente chiaro e decisamente non vivo. 
