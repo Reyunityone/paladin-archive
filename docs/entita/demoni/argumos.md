@@ -5,7 +5,10 @@ Demone Mosca Minore
 Demone minore e tirapiedi di [Arklas](demoni/arklas.md), recentemente deceduto per mano dello stesso. Genericamente, Sir Argumos veniva accompagnato (o più spesso preceduto) da un nugolo di mosche. 
 
 Status
-: deceduto 
+: Morto
+
+Luogo e data di morte
+: Folbon, 500 d.C.
 
 ## Aspetto
 Sir Argumos si presentava come un uomo dai vestiti eleganti e la grande testa di mosca, spesso accompagnato da un taccuino o qualcosa su cui scrivere. Aveva una marcata voce nasale e spesso ronzava tra una parola e l'altra.
